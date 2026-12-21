@@ -1,0 +1,44 @@
+{
+  "experiment": {
+    "experiment_id": "synthetic_scale",
+    "configuration_id": "SYNTHETIC_TOY_SCALE_V1",
+    "benchmark_percent": "98.08",
+    "evidence_kind": "synthetic",
+    "target_spins": 20000
+  },
+  "sessions": [
+    {
+      "session_id": "SYNTHETIC_SCALE_SESSION",
+      "first_round": 1,
+      "expected_last_round": 20000,
+      "bounds_evidence": "SYNTHETIC generated range; no game was played."
+    }
+  ],
+  "captures": [
+    {
+      "path": "captures/rounds-1-200.json",
+      "format": "json",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "path": "captures/rounds-201-500.json",
+      "format": "json",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "path": "captures/rounds-501-1000.json",
+      "format": "json",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "path": "captures/rounds-1001-2000.json",
+      "format": "json",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "path": "captures/rounds-2001-20000.json",
+      "format": "json",
+      "evidence_kind": "synthetic"
+    }
+  ]
+}

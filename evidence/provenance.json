@@ -1,0 +1,20 @@
+{
+  "kind": "actual_sanitized_observations",
+  "research_date": "2026-12-19",
+  "notes": [
+    "SESSION_A is a sanitized session alias, not the original launch token.",
+    "HTML is the captured table DOM with session display replaced by SESSION_A.",
+    "JSON contains only observed rounds 1, 4 and 5. Rounds 2 and 3 were not captured.",
+    "Round timestamps retain rendered strings; timezone/start-versus-end semantics remain unverified.",
+    "No synthetic spins are included in these evidence files. Tests explicitly generate synthetic fixtures separately."
+  ],
+  "files": {
+    "history-4-5.jpg": "bcbaf1d976a0ca64143d44cbca0390baa71ca1d106770a569dfd838100a7fd83",
+    "observations.json": "41821964bb3bbee6e6f501576c4bebe7e63255073ed85f5218b18006bb5597ab",
+    "replay.json": "e5fa0eeb94a7ad4ab2bccd43e510a1a4c03eae08170af952fb07b74de19f9289",
+    "statistics-5.jpg": "7ebd8537602236b54ed0ecbc494bfd261dcbecae29aca9fdb0aaf6a30f62637a",
+    "rtp-configurations.json": "1ef7007e91b08f5878800f6bb4303f518634d1307b63054954bb80cb2163fea8",
+    "history-rounds-4-5.html": "ec2aac7a53d53d1590ea830d0590292783015584e5309a0471a945652d6db102",
+    "loaded-rtp.jpg": "bc02380b9ba33756f54bf8299d63137fdea7ae5b2b5e56e5cc1c3cb8920dbafe"
+  }
+}

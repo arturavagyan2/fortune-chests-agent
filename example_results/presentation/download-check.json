@@ -1,0 +1,20 @@
+{
+  "dashboard_health_http": 200,
+  "csv_rows": 20000,
+  "csv_fields": [
+    "game",
+    "session_id",
+    "round_number",
+    "currency",
+    "wager_minor",
+    "payout_minor",
+    "time_display_raw",
+    "configuration_id",
+    "evidence_kind",
+    "origin"
+  ],
+  "csv_sha256": "ec6d8e6a74b8467465b32d80093aa4c91c63f83ab03de710b67addeb36cf60a3",
+  "json_download_parsed": true,
+  "csv_download_received_from_native_browser": true,
+  "download_note": "Native browser download acknowledgement was slow; both files completed. Server health remained 200 after detached restart."
+}

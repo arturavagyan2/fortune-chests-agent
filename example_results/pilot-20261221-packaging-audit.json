@@ -1,0 +1,14 @@
+{
+  "included_files": 172,
+  "excluded_sensitive_file_names": [
+    "example_results/adapter-local.sqlite.observer.lock",
+    "example_results/orchestration/state.sqlite.lock",
+    "example_results/orchestration/synthetic-state.sqlite.lock"
+  ],
+  "credential_scan": "passed",
+  "private_configuration_excluded": true,
+  "configured_key_bytes_scan": "passed",
+  "fresh_pilot_session_identity_scan": "passed",
+  "new_results_document_included": true,
+  "zip_rescan": "passed"
+}

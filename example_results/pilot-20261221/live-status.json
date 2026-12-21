@@ -1,0 +1,73 @@
+{
+  "updated_at": "2026-12-21T11:10:44.311507+00:00",
+  "status": "small_pilot_in_progress",
+  "new_validated_rounds": 1,
+  "progress": {
+    "experiment_id": "pilot_20261221_observed",
+    "evidence_kind": "observed",
+    "configuration_id": "PILOT_DEMO_20261221",
+    "completed_rounds": 1,
+    "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+    "expected_rounds": 1,
+    "missing_records": 0,
+    "coverage_bounds_known": true,
+    "data_completeness": 1.0,
+    "coverage_complete": true,
+    "unresolved_extraction_errors": 0,
+    "historical_extraction_errors": 1,
+    "elapsed_wall_seconds": 237.424876,
+    "elapsed_ingestion_seconds": 0.00401885001338087,
+    "elapsed_gameplay_seconds": null,
+    "verified_prefix_rounds": 1,
+    "target_spins": 200,
+    "target_complete": false,
+    "sessions": [
+      {
+        "session_id": "PILOT_SESSION_20261221",
+        "first_round": 1,
+        "expected_last_round": 1,
+        "observed_rounds": 1,
+        "missing_ranges": [],
+        "bounds_evidence": "Fresh session Statistics shows exactly 1 paid round, EUR 0.05 wager, EUR 0 payout; private statistics-one-raw.png. User reports lost after requested full settlement."
+      }
+    ],
+    "checkpoints": [
+      {
+        "spins": 200,
+        "reached": false
+      },
+      {
+        "spins": 500,
+        "reached": false
+      },
+      {
+        "spins": 1000,
+        "reached": false
+      },
+      {
+        "spins": 2000,
+        "reached": false
+      },
+      {
+        "spins": 20000,
+        "reached": false
+      }
+    ]
+  },
+  "current_loaded_rtp_reverified": true,
+  "benchmark_percent": "98.08",
+  "live_extraction_latency_seconds": [
+    0.8090654650004581
+  ],
+  "settled_duration_basis": "human prompt-to-final-confirmation brackets, not game-engine animation time",
+  "timed_rounds": 0,
+  "live_collection_records_per_second": null,
+  "live_estimated_remaining_seconds": null,
+  "bulk_collection_started": false,
+  "initial_live_capture_rejection": {
+    "count": 1,
+    "reason": "unrelated-game row rejected by overly strict adapter",
+    "reviewed_recovery": "fixed selected-game filtering; reprocessed original raw capture without reconstructing outcomes"
+  },
+  "next_checkpoint": 200
+}

@@ -1,0 +1,15 @@
+{
+  "private_file_mode": "0o600",
+  "git_private_file_ignored": true,
+  "all_prior_tests_unchanged": true,
+  "scan_includes_configured_credential_bytes": true,
+  "included_files": 123,
+  "excluded_sensitive_file_names": [
+    "example_results/adapter-local.sqlite.observer.lock",
+    "example_results/orchestration/state.sqlite.lock",
+    "example_results/orchestration/synthetic-state.sqlite.lock"
+  ],
+  "credential_scan": "passed",
+  "zip_rescan": "passed",
+  "archive_file": "fortune_chests_agent.zip"
+}

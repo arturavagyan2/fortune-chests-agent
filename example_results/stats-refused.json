@@ -1,0 +1,4 @@
+{
+  "error": "sample is incomplete or invalid; inspect progress/validate, or explicitly allow an observed-subset report",
+  "command": "stats"
+}

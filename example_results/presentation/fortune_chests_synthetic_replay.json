@@ -1,0 +1,25 @@
+{
+  "source_sha256": "fdbce9b368698c8d9d746ed288ccddcef452055afc3de61092aac14d6a17086c",
+  "origin": "SYNTHETIC EXPERIMENT",
+  "evidence_kind": "synthetic",
+  "configuration_id": "SYNTHETIC_TOY_SCALE_V1",
+  "record_count": 20000,
+  "source_coverage": 1.0,
+  "duration_seconds": 90,
+  "fps": 30,
+  "frame_count": 2700,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "pixel_format": "yuv420p",
+  "audio": "none (intentional silent motion graphics)",
+  "render_seconds": 347.8974766439933,
+  "video_sha256": "22fae900db3cae23513ca01cba68d9f08a174ccbe626706da688064494f76c0f",
+  "agent_performance_source": "example_results/presentation/studio_82621ee8baf5-performance.json",
+  "agent_trace_source": "example_results/presentation/studio_82621ee8baf5-trace.jsonl",
+  "limitations": [
+    "Animated reveal of existing data, not live game footage or collection speed.",
+    "Synthetic toy expectation is not game RTP.",
+    "Statistical values come from deterministic reports and their cumulative paths."
+  ]
+}

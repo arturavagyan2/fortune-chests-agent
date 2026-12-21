@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "experiment": {
+      "id": "stage1_observed",
+      "game": "Fortune Chests",
+      "currency": "EUR",
+      "configuration_id": "demo_loaded_9808_v1_1",
+      "benchmark_percent": "98.08",
+      "evidence_kind": "observed",
+      "target_spins": 20000,
+      "created_at": "2026-12-19T11:06:53.573624+00:00"
+    },
+    "validation": {
+      "valid_complete_sample": false,
+      "sqlite_integrity": "ok",
+      "foreign_key_errors": [],
+      "progress": {
+        "experiment_id": "stage1_observed",
+        "evidence_kind": "observed",
+        "configuration_id": "demo_loaded_9808_v1_1",
+        "completed_rounds": 3,
+        "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+        "expected_rounds": 5,
+        "missing_records": 2,
+        "coverage_bounds_known": true,
+        "data_completeness": 0.6,
+        "coverage_complete": false,
+        "unresolved_extraction_errors": 0,
+        "historical_extraction_errors": 0,
+        "elapsed_wall_seconds": 0.83809,
+        "elapsed_ingestion_seconds": 0.0039571629895363,
+        "elapsed_gameplay_seconds": null,
+        "verified_prefix_rounds": 1,
+        "target_spins": 20000,
+        "target_complete": false,
+        "sessions": [
+          {
+            "session_id": "SESSION_A",
+            "first_round": 1,
+            "expected_last_round": 5,
+            "observed_rounds": 3,
+            "missing_ranges": [
+              {
+                "first": 2,
+                "last": 3,
+                "count": 2
+              }
+            ],
+            "bounds_evidence": "Stage 1 Statistics screenshot statistics-5.jpg: five rounds, EUR 0.25 staked, EUR 0.00 won."
+          }
+        ],
+        "checkpoints": [
+          {
+            "spins": 200,
+            "reached": false
+          },
+          {
+            "spins": 500,
+            "reached": false
+          },
+          {
+            "spins": 1000,
+            "reached": false
+          },
+          {
+            "spins": 2000,
+            "reached": false
+          },
+          {
+            "spins": 20000,
+            "reached": false
+          }
+        ]
+      },
+      "issues": []
+    },
+    "provenance": [
+      {
+        "session_id": "SESSION_A",
+        "round_number": 1,
+        "sources": [
+          {
+            "source_id": 2,
+            "sha256": "41821964bb3bbee6e6f501576c4bebe7e63255073ed85f5218b18006bb5597ab",
+            "locator": "evidence/observations.json",
+            "ingested_at": "2026-12-19T11:06:53.613730+00:00",
+            "source_row": 1,
+            "format": "json"
+          }
+        ]
+      },
+      {
+        "session_id": "SESSION_A",
+        "round_number": 4,
+        "sources": [
+          {
+            "source_id": 1,
+            "sha256": "ec2aac7a53d53d1590ea830d0590292783015584e5309a0471a945652d6db102",
+            "locator": "evidence/history-rounds-4-5.html",
+            "ingested_at": "2026-12-19T11:06:53.597932+00:00",
+            "source_row": 2,
+            "format": "html"
+          },
+          {
+            "source_id": 2,
+            "sha256": "41821964bb3bbee6e6f501576c4bebe7e63255073ed85f5218b18006bb5597ab",
+            "locator": "evidence/observations.json",
+            "ingested_at": "2026-12-19T11:06:53.613730+00:00",
+            "source_row": 2,
+            "format": "json"
+          }
+        ]
+      },
+      {
+        "session_id": "SESSION_A",
+        "round_number": 5,
+        "sources": [
+          {
+            "source_id": 1,
+            "sha256": "ec2aac7a53d53d1590ea830d0590292783015584e5309a0471a945652d6db102",
+            "locator": "evidence/history-rounds-4-5.html",
+            "ingested_at": "2026-12-19T11:06:53.597932+00:00",
+            "source_row": 1,
+            "format": "html"
+          },
+          {
+            "source_id": 2,
+            "sha256": "41821964bb3bbee6e6f501576c4bebe7e63255073ed85f5218b18006bb5597ab",
+            "locator": "evidence/observations.json",
+            "ingested_at": "2026-12-19T11:06:53.613730+00:00",
+            "source_row": 3,
+            "format": "json"
+          }
+        ]
+      }
+    ]
+  },
+  "records": [
+    {
+      "game": "Fortune Chests",
+      "session_id": "SESSION_A",
+      "round_number": 1,
+      "currency": "EUR",
+      "wager_minor": 5,
+      "payout_minor": 0,
+      "time_display_raw": "12/19/2026, 1:55:29 PM",
+      "configuration_id": "demo_loaded_9808_v1_1",
+      "evidence_kind": "observed",
+      "coverage_complete": false
+    },
+    {
+      "game": "Fortune Chests",
+      "session_id": "SESSION_A",
+      "round_number": 4,
+      "currency": "EUR",
+      "wager_minor": 5,
+      "payout_minor": 0,
+      "time_display_raw": "12/19/2026, 2:02:49 PM",
+      "configuration_id": "demo_loaded_9808_v1_1",
+      "evidence_kind": "observed",
+      "coverage_complete": false
+    },
+    {
+      "game": "Fortune Chests",
+      "session_id": "SESSION_A",
+      "round_number": 5,
+      "currency": "EUR",
+      "wager_minor": 5,
+      "payout_minor": 0,
+      "time_display_raw": "12/19/2026, 2:02:52 PM",
+      "configuration_id": "demo_loaded_9808_v1_1",
+      "evidence_kind": "observed",
+      "coverage_complete": false
+    }
+  ]
+}

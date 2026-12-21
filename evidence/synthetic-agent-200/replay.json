@@ -1,0 +1,24 @@
+{
+  "experiment": {
+    "experiment_id": "synthetic_agent_200",
+    "configuration_id": "SYNTHETIC_AGENT_200",
+    "benchmark_percent": "98.08",
+    "evidence_kind": "synthetic",
+    "target_spins": 200
+  },
+  "sessions": [
+    {
+      "session_id": "SYNTHETIC_AGENT_SESSION",
+      "first_round": 1,
+      "expected_last_round": 200,
+      "bounds_evidence": "Generated fixture for orchestration success/checkpoint testing. No game was played."
+    }
+  ],
+  "captures": [
+    {
+      "path": "capture.json",
+      "format": "json",
+      "evidence_kind": "synthetic"
+    }
+  ]
+}

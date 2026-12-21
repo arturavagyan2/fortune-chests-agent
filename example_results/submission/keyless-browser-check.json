@@ -1,0 +1,27 @@
+{
+  "run_id": "studio_e9f14730dc30",
+  "mode": "offline",
+  "browser_launched": true,
+  "status": "target_complete",
+  "source": "synthetic_200",
+  "rounds": 200,
+  "credentials_supplied": false,
+  "real_llm_execution": false,
+  "real_api_requests": 0,
+  "active_execution_seconds": 1.7779145689855795,
+  "tools": [
+    "configure_experiment",
+    "discover_sources",
+    "load_dataset",
+    "inspect_progress",
+    "validate_data",
+    "diagnose_data",
+    "calculate_statistics",
+    "compare_checkpoints",
+    "interpret_results",
+    "generate_report"
+  ],
+  "screenshot": "keyless-offline-dashboard.jpg",
+  "new_environment": true,
+  "python": "3.14.4"
+}

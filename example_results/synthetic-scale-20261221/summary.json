@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-12-21T11:02:57.275736+00:00",
+  "evidence_kind": "synthetic",
+  "game_spins_performed": 0,
+  "experiment_id": "synthetic_scale",
+  "configuration_id": "SYNTHETIC_TOY_SCALE_V1",
+  "benchmark_percent": "98.08",
+  "seed": 20261221,
+  "rounds": 20000,
+  "distribution": {
+    "payout_multipliers": [
+      0,
+      1,
+      2,
+      5,
+      20
+    ],
+    "weights": [
+      70,
+      10,
+      10,
+      9,
+      1
+    ],
+    "toy_expected_rtp_percent": "95",
+    "description": "Invented software-test distribution, NOT Fortune Chests payout rules."
+  },
+  "elapsed_seconds": 34.71103922999464,
+  "ingestion_seconds": 1.4810697990178596,
+  "offline_ingestion_records_per_second": 13503.752499215487,
+  "live_records_per_second": null,
+  "live_estimated_remaining_seconds": null,
+  "checkpoints": [
+    {
+      "round_count": 200,
+      "evidence_kind": "synthetic",
+      "empirical_rtp_percent": "95.5",
+      "gross_return_per_100_wagered": "95.5",
+      "net_return_per_100_wagered": "-4.5",
+      "total_wagered_minor": 1000,
+      "total_payout_minor": 955,
+      "net_profit_minor": -45,
+      "sample_stddev_payout_multiple": 2.40664386093307,
+      "maximum_drawdown_minor": 175,
+      "benchmark_percent": "98.08",
+      "benchmark_gap_percentage_points": "-2.58",
+      "confidence_intervals": {
+        "level": 0.95,
+        "rtp_percent": [
+          64.5,
+          130.5
+        ],
+        "hit_rate": [
+          0.2546232099022851,
+          0.3823495608573036
+        ],
+        "profitable_spin_rate": [
+          0.15486176203836208,
+          0.26625698052422514
+        ],
+        "seed": 20261221,
+        "resamples": 2000,
+        "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+        "assume_iid": true,
+        "suppression_reason": null,
+        "limitations": [
+          "Conditional on the stated IID assumption and fixed collection design.",
+          "Bootstrap cannot recover rare payout tails absent from the sample.",
+          "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+          "Thirty rounds is a suppression threshold, not proof of adequate power."
+        ]
+      },
+      "data_completeness": 1.0,
+      "missing_records": 0,
+      "analysis_seconds": 0.29891266699996777
+    },
+    {
+      "round_count": 500,
+      "evidence_kind": "synthetic",
+      "empirical_rtp_percent": "99.6",
+      "gross_return_per_100_wagered": "99.6",
+      "net_return_per_100_wagered": "-0.4",
+      "total_wagered_minor": 2500,
+      "total_payout_minor": 2490,
+      "net_profit_minor": -10,
+      "sample_stddev_payout_multiple": 2.4347155232919344,
+      "maximum_drawdown_minor": 175,
+      "benchmark_percent": "98.08",
+      "benchmark_gap_percentage_points": "1.52",
+      "confidence_intervals": {
+        "level": 0.95,
+        "rtp_percent": [
+          79.0,
+          121.80499999999996
+        ],
+        "hit_rate": [
+          0.27486785583609774,
+          0.35596839881559983
+        ],
+        "profitable_spin_rate": [
+          0.18590093257162363,
+          0.25836869808684565
+        ],
+        "seed": 20261221,
+        "resamples": 2000,
+        "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+        "assume_iid": true,
+        "suppression_reason": null,
+        "limitations": [
+          "Conditional on the stated IID assumption and fixed collection design.",
+          "Bootstrap cannot recover rare payout tails absent from the sample.",
+          "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+          "Thirty rounds is a suppression threshold, not proof of adequate power."
+        ]
+      },
+      "data_completeness": 1.0,
+      "missing_records": 0,
+      "analysis_seconds": 0.5256668099900708
+    },
+    {
+      "round_count": 1000,
+      "evidence_kind": "synthetic",
+      "empirical_rtp_percent": "104.1",
+      "gross_return_per_100_wagered": "104.1",
+      "net_return_per_100_wagered": "4.1",
+      "total_wagered_minor": 5000,
+      "total_payout_minor": 5205,
+      "net_profit_minor": 205,
+      "sample_stddev_payout_multiple": 2.6774031238286637,
+      "maximum_drawdown_minor": 355,
+      "benchmark_percent": "98.08",
+      "benchmark_gap_percentage_points": "6.02",
+      "confidence_intervals": {
+        "level": 0.95,
+        "rtp_percent": [
+          88.39750000000001,
+          121.6
+        ],
+        "hit_rate": [
+          0.296687901945411,
+          0.3546514635245333
+        ],
+        "profitable_spin_rate": [
+          0.19351481458069164,
+          0.2446434772051615
+        ],
+        "seed": 20261221,
+        "resamples": 2000,
+        "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+        "assume_iid": true,
+        "suppression_reason": null,
+        "limitations": [
+          "Conditional on the stated IID assumption and fixed collection design.",
+          "Bootstrap cannot recover rare payout tails absent from the sample.",
+          "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+          "Thirty rounds is a suppression threshold, not proof of adequate power."
+        ]
+      },
+      "data_completeness": 1.0,
+      "missing_records": 0,
+      "analysis_seconds": 1.1777683710097335
+    },
+    {
+      "round_count": 2000,
+      "evidence_kind": "synthetic",
+      "empirical_rtp_percent": "101.15",
+      "gross_return_per_100_wagered": "101.15",
+      "net_return_per_100_wagered": "1.15",
+      "total_wagered_minor": 10000,
+      "total_payout_minor": 10115,
+      "net_profit_minor": 115,
+      "sample_stddev_payout_multiple": 2.609362400293994,
+      "maximum_drawdown_minor": 540,
+      "benchmark_percent": "98.08",
+      "benchmark_gap_percentage_points": "3.07",
+      "confidence_intervals": {
+        "level": 0.95,
+        "rtp_percent": [
+          90.94875,
+          112.9
+        ],
+        "hit_rate": [
+          0.2979556861056527,
+          0.3387421191047233
+        ],
+        "profitable_spin_rate": [
+          0.19609908295621392,
+          0.23199938513594393
+        ],
+        "seed": 20261221,
+        "resamples": 2000,
+        "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+        "assume_iid": true,
+        "suppression_reason": null,
+        "limitations": [
+          "Conditional on the stated IID assumption and fixed collection design.",
+          "Bootstrap cannot recover rare payout tails absent from the sample.",
+          "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+          "Thirty rounds is a suppression threshold, not proof of adequate power."
+        ]
+      },
+      "data_completeness": 1.0,
+      "missing_records": 0,
+      "analysis_seconds": 2.0423834120156243
+    },
+    {
+      "round_count": 20000,
+      "evidence_kind": "synthetic",
+      "empirical_rtp_percent": "94.955",
+      "gross_return_per_100_wagered": "94.955",
+      "net_return_per_100_wagered": "-5.045",
+      "total_wagered_minor": 100000,
+      "total_payout_minor": 94955,
+      "net_profit_minor": -5045,
+      "sample_stddev_payout_multiple": 2.4529993187489656,
+      "maximum_drawdown_minor": 5545,
+      "benchmark_percent": "98.08",
+      "benchmark_gap_percentage_points": "-3.125",
+      "confidence_intervals": {
+        "level": 0.95,
+        "rtp_percent": [
+          91.6445,
+          98.43025
+        ],
+        "hit_rate": [
+          0.29244571833441274,
+          0.3051315761781694
+        ],
+        "profitable_spin_rate": [
+          0.1939700571681283,
+          0.20504537570519613
+        ],
+        "seed": 20261221,
+        "resamples": 2000,
+        "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+        "assume_iid": true,
+        "suppression_reason": null,
+        "limitations": [
+          "Conditional on the stated IID assumption and fixed collection design.",
+          "Bootstrap cannot recover rare payout tails absent from the sample.",
+          "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+          "Thirty rounds is a suppression threshold, not proof of adequate power."
+        ]
+      },
+      "data_completeness": 1.0,
+      "missing_records": 0,
+      "analysis_seconds": 22.51588888798142
+    }
+  ],
+  "limitations": [
+    "All rows are synthetic; no evidence about actual game returns or volatility.",
+    "98.08% is a comparison reference, not the expectation of this toy generator.",
+    "Intervals are conditional on the independent-draw toy model and are not simultaneous checkpoint intervals.",
+    "Synthetic processing speed cannot estimate browser/game throughput.",
+    "No real game timestamps, bonus mechanics, or finality are simulated."
+  ]
+}

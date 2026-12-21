@@ -1,0 +1,10 @@
+{
+  "run_id": "synthetic-200",
+  "mode": "offline",
+  "status": "target_complete",
+  "steps": 10,
+  "failures": 0,
+  "recovery_count": 0,
+  "report_path": "/home/artur/Documents/Codex/2026-12-19/stage-1-research-and-technical-feasibility-2/outputs/fortune_chests_agent/example_results/orchestration/synthetic-200-report.json",
+  "real_llm_execution": false
+}

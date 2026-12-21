@@ -1,0 +1,31 @@
+{
+  "experiment": {
+    "experiment_id": "stage1_observed",
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "benchmark_percent": "98.08",
+    "evidence_kind": "observed",
+    "game": "Fortune Chests",
+    "currency": "EUR",
+    "target_spins": 20000
+  },
+  "sessions": [
+    {
+      "session_id": "SESSION_A",
+      "first_round": 1,
+      "expected_last_round": 5,
+      "bounds_evidence": "Stage 1 Statistics screenshot statistics-5.jpg: five rounds, EUR 0.25 staked, EUR 0.00 won."
+    }
+  ],
+  "captures": [
+    {
+      "path": "history-rounds-4-5.html",
+      "format": "html",
+      "evidence_kind": "observed"
+    },
+    {
+      "path": "observations.json",
+      "format": "json",
+      "evidence_kind": "observed"
+    }
+  ]
+}

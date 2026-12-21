@@ -1,0 +1,36 @@
+{
+  "previous_tests_preserved": 59,
+  "new_tests": 25,
+  "tests_total": 84,
+  "tests_passed": 84,
+  "tests_skipped": 0,
+  "elapsed_seconds": 10.07,
+  "test_files_sha256": {
+    "tests/test_observer.py": "f9f812ee32f002f36f3bba16b5357d4c335af206327af27f5ad30ae7ea77a8aa",
+    "tests/test_orchestration.py": "5b8bad6c41a54c0917141d10d2977a38b5d6f5e724c38e89967a92a9eae0f079",
+    "tests/test_project.py": "b1f29abd71fb4638df2dc57bdd38e2408ff8ffbbbfac2683f648cec481a8750f"
+  },
+  "previous_test_hashes_unchanged": true,
+  "real_llm_execution_verified": false,
+  "real_llm_blocker": "OPENAI_API_KEY not available",
+  "offline_workflows": {
+    "observed": {
+      "status": "incomplete",
+      "real_llm_execution": false,
+      "completed_rounds": 3,
+      "missing_records": 2
+    },
+    "observed-partial": {
+      "status": "incomplete",
+      "real_llm_execution": false,
+      "completed_rounds": 3,
+      "missing_records": 2
+    },
+    "synthetic-200": {
+      "status": "target_complete",
+      "real_llm_execution": false,
+      "completed_rounds": 200,
+      "missing_records": 0
+    }
+  }
+}

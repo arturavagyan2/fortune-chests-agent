@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "method": "Independent integer/Decimal sums, cumulative path, drawdown, sample-variance algebra and inverse-normal Wilson checks; exact seeded-bootstrap reproduction using the existing engine. No new observations.",
+  "checkpoints": [
+    {
+      "round_count": 200,
+      "total_wagered_minor": 1000,
+      "total_payout_minor": 955,
+      "net_profit_minor": -45,
+      "maximum_drawdown_minor": 175,
+      "rtp_percent": "95.5",
+      "hit_rate": "0.315",
+      "profitable_spin_rate": "0.205",
+      "sample_stddev_payout_multiple": 2.40664386093307,
+      "rtp_ci": [
+        64.5,
+        130.5
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "round_count": 500,
+      "total_wagered_minor": 2500,
+      "total_payout_minor": 2490,
+      "net_profit_minor": -10,
+      "maximum_drawdown_minor": 175,
+      "rtp_percent": "99.6",
+      "hit_rate": "0.314",
+      "profitable_spin_rate": "0.22",
+      "sample_stddev_payout_multiple": 2.4347155232919344,
+      "rtp_ci": [
+        79.0,
+        121.80499999999996
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "round_count": 1000,
+      "total_wagered_minor": 5000,
+      "total_payout_minor": 5205,
+      "net_profit_minor": 205,
+      "maximum_drawdown_minor": 355,
+      "rtp_percent": "104.1",
+      "hit_rate": "0.325",
+      "profitable_spin_rate": "0.218",
+      "sample_stddev_payout_multiple": 2.6774031238286637,
+      "rtp_ci": [
+        88.39750000000001,
+        121.6
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "round_count": 2000,
+      "total_wagered_minor": 10000,
+      "total_payout_minor": 10115,
+      "net_profit_minor": 115,
+      "maximum_drawdown_minor": 540,
+      "rtp_percent": "101.15",
+      "hit_rate": "0.318",
+      "profitable_spin_rate": "0.2135",
+      "sample_stddev_payout_multiple": 2.609362400293994,
+      "rtp_ci": [
+        90.94875,
+        112.9
+      ],
+      "all_checks_passed": true
+    },
+    {
+      "round_count": 20000,
+      "total_wagered_minor": 100000,
+      "total_payout_minor": 94955,
+      "net_profit_minor": -5045,
+      "maximum_drawdown_minor": 5545,
+      "rtp_percent": "94.955",
+      "hit_rate": "0.29875",
+      "profitable_spin_rate": "0.19945",
+      "sample_stddev_payout_multiple": 2.4529993187489656,
+      "rtp_ci": [
+        91.6445,
+        98.43025
+      ],
+      "all_checks_passed": true
+    }
+  ],
+  "observed_pilot_verified": true,
+  "public_and_loaded_configurations_kept_separate": true,
+  "interpretation_limits": [
+    "Synthetic expectation 95%; comparison benchmark 98.08% is not its generator expectation.",
+    "Paired bootstrap is conditional on IID; not an anytime-valid confidence sequence.",
+    "Sample SD is not provider volatility and normalized $100 is not FX conversion.",
+    "Incomplete samples and one-round pilot do not justify population inference."
+  ],
+  "real_agent_core_statistics_matched_saved_source": true
+}

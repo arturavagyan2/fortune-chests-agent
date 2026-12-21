@@ -1,0 +1,18 @@
+[
+  {
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "rtp_percent": "98.08",
+    "role": "experiment_benchmark",
+    "evidence": "official-rtp.jpg",
+    "version": "1.1",
+    "build": "401418(67826/67853/1823),5257(5bdba/1823)",
+    "risk_game_included": false
+  },
+  {
+    "configuration_id": "public_listing_9608",
+    "rtp_percent": "96.08",
+    "role": "public_listing_only_not_this_experiment",
+    "source": "https://endorphina.com/games/fortune-chests",
+    "loaded_build_verified": false
+  }
+]

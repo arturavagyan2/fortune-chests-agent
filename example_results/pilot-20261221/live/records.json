@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "experiment": {
+      "id": "pilot_20261221_observed",
+      "game": "Fortune Chests",
+      "currency": "EUR",
+      "configuration_id": "PILOT_DEMO_20261221",
+      "benchmark_percent": "98.08",
+      "evidence_kind": "observed",
+      "target_spins": 200,
+      "created_at": "2026-12-21T11:10:44.240461+00:00"
+    },
+    "validation": {
+      "valid_complete_sample": true,
+      "sqlite_integrity": "ok",
+      "foreign_key_errors": [],
+      "progress": {
+        "experiment_id": "pilot_20261221_observed",
+        "evidence_kind": "observed",
+        "configuration_id": "PILOT_DEMO_20261221",
+        "completed_rounds": 1,
+        "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+        "expected_rounds": 1,
+        "missing_records": 0,
+        "coverage_bounds_known": true,
+        "data_completeness": 1.0,
+        "coverage_complete": true,
+        "unresolved_extraction_errors": 0,
+        "historical_extraction_errors": 0,
+        "elapsed_wall_seconds": 0.050165,
+        "elapsed_ingestion_seconds": 0.001901031006127596,
+        "elapsed_gameplay_seconds": null,
+        "verified_prefix_rounds": 1,
+        "target_spins": 200,
+        "target_complete": false,
+        "sessions": [
+          {
+            "session_id": "PILOT_SESSION_20261221",
+            "first_round": 1,
+            "expected_last_round": 1,
+            "observed_rounds": 1,
+            "missing_ranges": [],
+            "bounds_evidence": "Original session identity privately verified against launch/Statistics; public alias. Fresh session Statistics shows exactly 1 paid round, EUR 0.05 wager, EUR 0 payout; private statistics-one-raw.png. User reports lost after requested full settlement."
+          }
+        ],
+        "checkpoints": [
+          {
+            "spins": 200,
+            "reached": false
+          },
+          {
+            "spins": 500,
+            "reached": false
+          },
+          {
+            "spins": 1000,
+            "reached": false
+          },
+          {
+            "spins": 2000,
+            "reached": false
+          },
+          {
+            "spins": 20000,
+            "reached": false
+          }
+        ]
+      },
+      "issues": []
+    },
+    "provenance": [
+      {
+        "session_id": "PILOT_SESSION_20261221",
+        "round_number": 1,
+        "sources": [
+          {
+            "source_id": 1,
+            "sha256": "c173022ffa0e453d8ce32e910cb05434ef8c625dc2b8365a820f29f9a5f72962",
+            "locator": "/home/artur/Documents/Codex/2026-12-19/stage-1-research-and-technical-feasibility-2/outputs/fortune_chests_agent/example_results/pilot-20261221/live/normalized-through-1.json",
+            "ingested_at": "2026-12-21T11:10:44.270257+00:00",
+            "source_row": 1,
+            "format": "json"
+          }
+        ]
+      }
+    ]
+  },
+  "records": [
+    {
+      "game": "Fortune Chests",
+      "session_id": "PILOT_SESSION_20261221",
+      "round_number": 1,
+      "currency": "EUR",
+      "wager_minor": 5,
+      "payout_minor": 0,
+      "time_display_raw": "12/21/2026, 3:03:06 PM",
+      "configuration_id": "PILOT_DEMO_20261221",
+      "evidence_kind": "observed",
+      "coverage_complete": true
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "execution_mode": "llm",
+  "execution_backend": "openai_api",
+  "real_llm_execution": true,
+  "real_llm_calls": 10,
+  "run_id": "verify-20261221-insufficient-20000",
+  "status": "incomplete",
+  "request": "Analyze 20,000 Fortune Chests demo spins from the registered observed dataset, compare checkpoints and report whether sufficient data exists.",
+  "configuration": {
+    "target_spins": 20000,
+    "benchmark_percent": "98.08",
+    "return_unit": 100,
+    "currency_interpretation": "per 100 wager units; no EUR/USD conversion",
+    "checkpoints": [
+      200,
+      500,
+      1000,
+      2000,
+      20000
+    ]
+  },
+  "evidence_report": {
+    "status": "blocked_incomplete_data",
+    "reason": "sample is incomplete or invalid; inspect progress/validate, or explicitly allow an observed-subset report",
+    "validation": {
+      "valid_complete_sample": false,
+      "sqlite_integrity": "ok",
+      "foreign_key_errors": [],
+      "progress": {
+        "experiment_id": "stage1_observed",
+        "evidence_kind": "observed",
+        "configuration_id": "demo_loaded_9808_v1_1",
+        "completed_rounds": 3,
+        "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+        "expected_rounds": 5,
+        "missing_records": 2,
+        "coverage_bounds_known": true,
+        "data_completeness": 0.6,
+        "coverage_complete": false,
+        "unresolved_extraction_errors": 0,
+        "historical_extraction_errors": 0,
+        "elapsed_wall_seconds": 10.635068,
+        "elapsed_ingestion_seconds": 0.004069578979397193,
+        "elapsed_gameplay_seconds": null,
+        "verified_prefix_rounds": 1,
+        "target_spins": 20000,
+        "target_complete": false,
+        "sessions": [
+          {
+            "session_id": "SESSION_A",
+            "first_round": 1,
+            "expected_last_round": 5,
+            "observed_rounds": 3,
+            "missing_ranges": [
+              {
+                "first": 2,
+                "last": 3,
+                "count": 2
+              }
+            ],
+            "bounds_evidence": "Stage 1 Statistics screenshot statistics-5.jpg: five rounds, EUR 0.25 staked, EUR 0.00 won."
+          }
+        ],
+        "checkpoints": [
+          {
+            "spins": 200,
+            "reached": false
+          },
+          {
+            "spins": 500,
+            "reached": false
+          },
+          {
+            "spins": 1000,
+            "reached": false
+          },
+          {
+            "spins": 2000,
+            "reached": false
+          },
+          {
+            "spins": 20000,
+            "reached": false
+          }
+        ]
+      },
+      "issues": []
+    },
+    "statistics": null
+  },
+  "checkpoint_comparisons": [
+    {
+      "spins": 200,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 500,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 1000,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 2000,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 20000,
+      "reached": false,
+      "statistics": null
+    }
+  ],
+  "interpretation": {
+    "conclusions": [
+      "incomplete_evidence",
+      "target_unfinished",
+      "small_sample",
+      "intervals_withheld",
+      "benchmark_not_guaranteed",
+      "no_prediction"
+    ],
+    "statements": [
+      "Missing records, unknown bounds or unresolved issues prevent a complete-sample claim.",
+      "The requested collection target has not been demonstrated as complete.",
+      "The available sample is too small to characterize rare outcomes reliably.",
+      "Population confidence intervals are withheld under the stated validation or modeling conditions.",
+      "A theoretical benchmark does not guarantee sample convergence or future returns.",
+      "The experiment describes collected outcomes and does not predict future random outcomes."
+    ]
+  },
+  "recovery_count": 0,
+  "failure": null,
+  "source_provenance": [
+    {
+      "sha256": "ec2aac7a53d53d1590ea830d0590292783015584e5309a0471a945652d6db102",
+      "format": "html",
+      "locator": "/home/artur/Documents/Codex/2026-12-19/stage-1-research-and-technical-feasibility-2/outputs/fortune_chests_agent/evidence/history-rounds-4-5.html",
+      "ingested_at": "2026-12-21T09:54:12.870749+00:00"
+    },
+    {
+      "sha256": "41821964bb3bbee6e6f501576c4bebe7e63255073ed85f5218b18006bb5597ab",
+      "format": "json",
+      "locator": "/home/artur/Documents/Codex/2026-12-19/stage-1-research-and-technical-feasibility-2/outputs/fortune_chests_agent/evidence/observations.json",
+      "ingested_at": "2026-12-21T09:54:12.886136+00:00"
+    }
+  ],
+  "methodology": [
+    "All arithmetic and intervals come from the existing deterministic engine.",
+    "Source benchmark is authoritative; public and loaded RTP configurations are not merged.",
+    "Return per $100 means normalized per 100 wager units; EUR observations are not converted to USD.",
+    "No individual spin or cumulative trajectory is sent to the language model.",
+    "No prediction of random future outcomes; bonus finality requires external verified settlement evidence.",
+    "Offline policy orchestration is not real LLM execution; test doubles never verify the API."
+  ],
+  "limits": [
+    "Live observation does not initiate spins and requires explicit host authorization.",
+    "History retention, actual live bonus representation and long-run collection remain separately unverified."
+  ],
+  "performance": {
+    "real_api_requests": 10,
+    "injected_client_requests": 0,
+    "completed_real_responses": 10,
+    "api_errors": 0,
+    "usage_complete": true,
+    "input_tokens": 17698,
+    "output_tokens": 189,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 12088,
+    "cache_write_30m_tokens": 12088,
+    "cache_write_12h_tokens": 0,
+    "reasoning_output_tokens": 0,
+    "estimated_api_cost_usd": "0.04333",
+    "cost_basis": "Estimate from provider-reported usage and cited token rates; not an invoice",
+    "pricing": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "service_tier": "default",
+      "verified_on": "2026-12-21",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "cache_source_url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "maximum_input_tokens": 272000,
+      "input_usd_per_million": "2",
+      "cached_input_usd_per_million": "0.10",
+      "cache_write_30m_usd_per_million": "2.50",
+      "cache_write_12h_usd_per_million": "5",
+      "output_usd_per_million": "10",
+      "default_cache_write_ttl": "30m",
+      "require_cache_write_usage": true
+    },
+    "active_execution_seconds": 14.93417147101718,
+    "unfinished_execution_segments": 0,
+    "api_seconds": 14.08985492598731,
+    "requested_models": [
+      "gpt-6.2-sol"
+    ],
+    "returned_models": [
+      "gpt-6.2-sol"
+    ],
+    "requests": [
+      {
+        "id": "d331122f838a45ee8617709f9209f5fd",
+        "step": 1,
+        "started_at": "2026-12-21T09:54:08.727257+00:00",
+        "seconds": 1.5041742989851627,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "d331122f838a45ee8617709f9209f5fd",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 965,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 22,
+        "provider_request_id": "req_ba10caf52a9444149afb1d9fbfa9b8e1",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f740fdf887d2a294662fa914fcc1",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "72ce8f2cb8964ee790d3f261aeaf95f6",
+        "step": 2,
+        "started_at": "2026-12-21T09:54:10.291284+00:00",
+        "seconds": 1.2149711420061067,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "72ce8f2cb8964ee790d3f261aeaf95f6",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 1135,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 15,
+        "provider_request_id": "req_da0b7c2a4c4b4ec6850256da4cca8bb9",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f74269a087d2b92a7afbff5c3445",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "69945d2fc92947dba261c7cb46976273",
+        "step": 3,
+        "started_at": "2026-12-21T09:54:11.572854+00:00",
+        "seconds": 1.2319503600010648,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "69945d2fc92947dba261c7cb46976273",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 1214,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 20,
+        "provider_request_id": "req_276d6aad8a574c809cfb8b43d9d8fd47",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f743ba6487d283ed26d444e8d49b",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "e266162f82a943f196e18661e059f581",
+        "step": 4,
+        "started_at": "2026-12-21T09:54:12.919452+00:00",
+        "seconds": 1.8828758199815638,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "e266162f82a943f196e18661e059f581",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 1269,
+        "cache_write_tokens": 1269,
+        "cached_input_tokens": 0,
+        "input_tokens": 1597,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 14,
+        "provider_request_id": "req_7e67768a62cb45d4a7ab48f5285b1be4",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f74510c887d2919d150bfb593ca2",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "23b6e78849344d7cb6cdbfcd7b900132",
+        "step": 5,
+        "started_at": "2026-12-21T09:54:14.860124+00:00",
+        "seconds": 1.4318646149768028,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "23b6e78849344d7cb6cdbfcd7b900132",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 1466,
+        "cache_write_tokens": 1466,
+        "cached_input_tokens": 0,
+        "input_tokens": 1794,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 14,
+        "provider_request_id": "req_3824d8dae4a54d4fb6902a9f280859ac",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f747073487d2ac6f8556dc42ea95",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "e462b52f33e5478eb86c3a3e4937eaad",
+        "step": 6,
+        "started_at": "2026-12-21T09:54:16.353570+00:00",
+        "seconds": 1.1467011409986299,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "e462b52f33e5478eb86c3a3e4937eaad",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 1563,
+        "cache_write_tokens": 1563,
+        "cached_input_tokens": 0,
+        "input_tokens": 1891,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 16,
+        "provider_request_id": "req_4a069f58fe704e5e86f6bd0d9797c32a",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f748862887d2a660e97fe5208bb4",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "e7ffe89fac0d4426bc3e481fde17894f",
+        "step": 7,
+        "started_at": "2026-12-21T09:54:17.559482+00:00",
+        "seconds": 1.6878000130236614,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "e7ffe89fac0d4426bc3e481fde17894f",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 1714,
+        "cache_write_tokens": 1714,
+        "cached_input_tokens": 0,
+        "input_tokens": 2042,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 14,
+        "provider_request_id": "req_f3b075546d35401c95b40f5165072546",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f749b22887d2b56ac6f575747400",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "ab5b9511fd674e75bdf22ebcc01bc7b9",
+        "step": 8,
+        "started_at": "2026-12-21T09:54:19.315277+00:00",
+        "seconds": 1.1269152440072503,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "ab5b9511fd674e75bdf22ebcc01bc7b9",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 1773,
+        "cache_write_tokens": 1773,
+        "cached_input_tokens": 0,
+        "input_tokens": 2101,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 15,
+        "provider_request_id": "req_06b704f5db4841079b1ccf0f3d10f506",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f74b779887d285098a67f72793de",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "94b030eb0b1448d0a0f41dbe82279dae",
+        "step": 9,
+        "started_at": "2026-12-21T09:54:20.501649+00:00",
+        "seconds": 1.586115031997906,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "94b030eb0b1448d0a0f41dbe82279dae",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 1995,
+        "cache_write_tokens": 1995,
+        "cached_input_tokens": 0,
+        "input_tokens": 2323,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 45,
+        "provider_request_id": "req_1bc70ff1acdb4cf4b7178824b65d7e6d",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f74cad9087d2bce7a784b4a0fe5f",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      },
+      {
+        "id": "e8daee78cb914584bc63f0a74648224f",
+        "step": 10,
+        "started_at": "2026-12-21T09:54:22.149012+00:00",
+        "seconds": 1.2764872600091621,
+        "status": "completed",
+        "real_api": true,
+        "attempt_id": "e8daee78cb914584bc63f0a74648224f",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 2308,
+        "cache_write_tokens": 2308,
+        "cached_input_tokens": 0,
+        "input_tokens": 2636,
+        "max_output_tokens": 4096,
+        "model_requested": "gpt-6.2-sol",
+        "model_returned": "gpt-6.2-sol",
+        "output_tokens": 14,
+        "provider_request_id": "req_0305787c434e49c39417c11391b529c1",
+        "reasoning_output_tokens": 0,
+        "response_id": "resp_07eeed51931eb7d6016b28f74e560887d2afaecd33a32e4038",
+        "response_status": "completed",
+        "service_tier": "default",
+        "service_tier_requested": "default"
+      }
+    ],
+    "tool_sequence": [
+      "configure_experiment",
+      "discover_sources",
+      "load_dataset",
+      "inspect_progress",
+      "validate_data",
+      "diagnose_data",
+      "calculate_statistics",
+      "compare_checkpoints",
+      "interpret_results",
+      "generate_report"
+    ],
+    "decisions_and_errors": []
+  }
+}

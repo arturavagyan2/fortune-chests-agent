@@ -1,0 +1,29 @@
+{
+  "credential_scan": "passed; exact configured secret bytes plus credential patterns",
+  "private_work_configuration_and_caches_excluded": true,
+  "signed_demo_urls_scan": "passed",
+  "git_ignore_checks": {
+    "work/openai.env": true,
+    ".env": true,
+    ".streamlit/secrets.toml": true,
+    ".venv/bin/python": true,
+    "__pycache__/cache.pyc": true,
+    "local.sqlite.lock": true,
+    "ledger.sqlite-wal": true,
+    "archive.zip": true
+  },
+  "files_before_audit": 236,
+  "largest_file_bytes": 17753577,
+  "no_file_above_100_mib": true,
+  "video_sha256": "22fae900db3cae23513ca01cba68d9f08a174ccbe626706da688064494f76c0f",
+  "video_and_sanitized_traces_preserved": true,
+  "cloud_runtime_requirements": "requirements.txt",
+  "python": "3.14.4",
+  "git_branch": "main",
+  "remote": null,
+  "committed": false,
+  "published": false,
+  "publication_directory": "fortune_chests_submission",
+  "note": "Clean allow-listed publication copy; private original work tree is retained outside it.",
+  "source_and_current_submission_docs_whitespace_check": "passed; raw evidence CSV/trace formatting preserved"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "not_run_no_api_key",
+  "checked_at_utc": "2026-12-19T14:11:31.194077+00:00",
+  "api_key_available": false,
+  "real_llm_execution": false,
+  "api_requests_made": 0,
+  "mocked_protocol_test_is_real_llm_verification": false
+}

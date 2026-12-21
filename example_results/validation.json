@@ -1,0 +1,64 @@
+{
+  "valid_complete_sample": false,
+  "sqlite_integrity": "ok",
+  "foreign_key_errors": [],
+  "progress": {
+    "experiment_id": "stage1_observed",
+    "evidence_kind": "observed",
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "completed_rounds": 3,
+    "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+    "expected_rounds": 5,
+    "missing_records": 2,
+    "coverage_bounds_known": true,
+    "data_completeness": 0.6,
+    "coverage_complete": false,
+    "unresolved_extraction_errors": 0,
+    "historical_extraction_errors": 0,
+    "elapsed_wall_seconds": 0.271002,
+    "elapsed_ingestion_seconds": 0.0039571629895363,
+    "elapsed_gameplay_seconds": null,
+    "verified_prefix_rounds": 1,
+    "target_spins": 20000,
+    "target_complete": false,
+    "sessions": [
+      {
+        "session_id": "SESSION_A",
+        "first_round": 1,
+        "expected_last_round": 5,
+        "observed_rounds": 3,
+        "missing_ranges": [
+          {
+            "first": 2,
+            "last": 3,
+            "count": 2
+          }
+        ],
+        "bounds_evidence": "Stage 1 Statistics screenshot statistics-5.jpg: five rounds, EUR 0.25 staked, EUR 0.00 won."
+      }
+    ],
+    "checkpoints": [
+      {
+        "spins": 200,
+        "reached": false
+      },
+      {
+        "spins": 500,
+        "reached": false
+      },
+      {
+        "spins": 1000,
+        "reached": false
+      },
+      {
+        "spins": 2000,
+        "reached": false
+      },
+      {
+        "spins": 20000,
+        "reached": false
+      }
+    ]
+  },
+  "issues": []
+}

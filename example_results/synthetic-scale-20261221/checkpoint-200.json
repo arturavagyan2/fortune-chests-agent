@@ -1,0 +1,2007 @@
+{
+  "status": "complete_declared_scope",
+  "reason": null,
+  "validation": {
+    "valid_complete_sample": true,
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": [],
+    "progress": {
+      "experiment_id": "synthetic_scale",
+      "evidence_kind": "synthetic",
+      "configuration_id": "SYNTHETIC_TOY_SCALE_V1",
+      "completed_rounds": 200,
+      "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+      "expected_rounds": 200,
+      "missing_records": 0,
+      "coverage_bounds_known": true,
+      "data_completeness": 1.0,
+      "coverage_complete": true,
+      "unresolved_extraction_errors": 0,
+      "historical_extraction_errors": 0,
+      "elapsed_wall_seconds": 0.112008,
+      "elapsed_ingestion_seconds": 0.038955909985816106,
+      "elapsed_gameplay_seconds": null,
+      "verified_prefix_rounds": 200,
+      "target_spins": 20000,
+      "target_complete": false,
+      "sessions": [
+        {
+          "session_id": "SYNTHETIC_SCALE_SESSION",
+          "first_round": 1,
+          "expected_last_round": 200,
+          "observed_rounds": 200,
+          "missing_ranges": [],
+          "bounds_evidence": "SYNTHETIC generated prefix; no provider settlement claim."
+        }
+      ],
+      "checkpoints": [
+        {
+          "spins": 200,
+          "reached": true
+        },
+        {
+          "spins": 500,
+          "reached": false
+        },
+        {
+          "spins": 1000,
+          "reached": false
+        },
+        {
+          "spins": 2000,
+          "reached": false
+        },
+        {
+          "spins": 20000,
+          "reached": false
+        }
+      ]
+    },
+    "issues": []
+  },
+  "statistics": {
+    "experiment_id": "synthetic_scale",
+    "configuration_id": "SYNTHETIC_TOY_SCALE_V1",
+    "evidence_kind": "synthetic",
+    "currency": "EUR",
+    "minor_units_per_unit": 100,
+    "scope": "complete_declared_ranges",
+    "coverage_complete": true,
+    "target_complete": false,
+    "round_count": 200,
+    "total_wagered_minor": 1000,
+    "total_payout_minor": 955,
+    "net_profit_minor": -45,
+    "empirical_rtp_percent": "95.5",
+    "gross_return_per_100_wagered": "95.5",
+    "net_return_per_100_wagered": "-4.5",
+    "hit_rate": "0.315",
+    "profitable_spin_rate": "0.205",
+    "payout_distribution_minor": [
+      {
+        "payout_minor": 0,
+        "count": 137
+      },
+      {
+        "payout_minor": 5,
+        "count": 22
+      },
+      {
+        "payout_minor": 10,
+        "count": 22
+      },
+      {
+        "payout_minor": 25,
+        "count": 17
+      },
+      {
+        "payout_minor": 100,
+        "count": 2
+      }
+    ],
+    "payout_multiple_distribution": {
+      "zero": 137,
+      "0_to_1_exclusive": 0,
+      "exactly_1": 22,
+      "1_to_5_exclusive": 22,
+      "5_to_20": 17,
+      "20_to_100": 2,
+      "100_plus": 0
+    },
+    "sample_stddev_payout_multiple": 2.40664386093307,
+    "sample_stddev_net_profit_minor": 12.03321930466535,
+    "maximum_drawdown_minor": 175,
+    "observed_subsequence_drawdown_minor": 175,
+    "benchmark_percent": "98.08",
+    "benchmark_gap_percentage_points": "-2.58",
+    "convergence_interpretation": "descriptive gap only; approaching or matching the benchmark is not guaranteed",
+    "cumulative_path": [
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 1,
+        "new_session": true,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -5,
+        "cumulative_rtp_percent": "0",
+        "benchmark_gap_percentage_points": "-98.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 2,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "0",
+        "benchmark_gap_percentage_points": "-98.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 3,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "0",
+        "benchmark_gap_percentage_points": "-98.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 4,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "0",
+        "benchmark_gap_percentage_points": "-98.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 5,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": 0,
+        "cumulative_rtp_percent": "100",
+        "benchmark_gap_percentage_points": "1.92"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 6,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -5,
+        "cumulative_rtp_percent": "83.33333333333333333333333333",
+        "benchmark_gap_percentage_points": "-14.74666666666666666666666667"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 7,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "71.42857142857142857142857143",
+        "benchmark_gap_percentage_points": "-26.65142857142857142857142857"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 8,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "62.5",
+        "benchmark_gap_percentage_points": "-35.58"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 9,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "55.55555555555555555555555556",
+        "benchmark_gap_percentage_points": "-42.52444444444444444444444444"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 10,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "50",
+        "benchmark_gap_percentage_points": "-48.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 11,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "54.54545454545454545454545455",
+        "benchmark_gap_percentage_points": "-43.53454545454545454545454545"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 12,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "50",
+        "benchmark_gap_percentage_points": "-48.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 13,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "46.15384615384615384615384615",
+        "benchmark_gap_percentage_points": "-51.92615384615384615384615385"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 14,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "42.85714285714285714285714286",
+        "benchmark_gap_percentage_points": "-55.22285714285714285714285714"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 15,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "40",
+        "benchmark_gap_percentage_points": "-58.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 16,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "37.5",
+        "benchmark_gap_percentage_points": "-60.58"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 17,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "35.29411764705882352941176471",
+        "benchmark_gap_percentage_points": "-62.78588235294117647058823529"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 18,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -60,
+        "cumulative_rtp_percent": "33.33333333333333333333333333",
+        "benchmark_gap_percentage_points": "-64.74666666666666666666666667"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 19,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "31.57894736842105263157894737",
+        "benchmark_gap_percentage_points": "-66.50105263157894736842105263"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 20,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "30",
+        "benchmark_gap_percentage_points": "-68.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 21,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -75,
+        "cumulative_rtp_percent": "28.57142857142857142857142857",
+        "benchmark_gap_percentage_points": "-69.50857142857142857142857143"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 22,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -80,
+        "cumulative_rtp_percent": "27.27272727272727272727272727",
+        "benchmark_gap_percentage_points": "-70.80727272727272727272727273"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 23,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -85,
+        "cumulative_rtp_percent": "26.08695652173913043478260870",
+        "benchmark_gap_percentage_points": "-71.99304347826086956521739130"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 24,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -90,
+        "cumulative_rtp_percent": "25",
+        "benchmark_gap_percentage_points": "-73.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 25,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -95,
+        "cumulative_rtp_percent": "24",
+        "benchmark_gap_percentage_points": "-74.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 26,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -100,
+        "cumulative_rtp_percent": "23.07692307692307692307692308",
+        "benchmark_gap_percentage_points": "-75.00307692307692307692307692"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 27,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -105,
+        "cumulative_rtp_percent": "22.22222222222222222222222222",
+        "benchmark_gap_percentage_points": "-75.85777777777777777777777778"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 28,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -105,
+        "cumulative_rtp_percent": "25",
+        "benchmark_gap_percentage_points": "-73.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 29,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -110,
+        "cumulative_rtp_percent": "24.13793103448275862068965517",
+        "benchmark_gap_percentage_points": "-73.94206896551724137931034483"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 30,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "90",
+        "benchmark_gap_percentage_points": "-8.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 31,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "87.09677419354838709677419355",
+        "benchmark_gap_percentage_points": "-10.98322580645161290322580645"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 32,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "87.5",
+        "benchmark_gap_percentage_points": "-10.58"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 33,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "84.84848484848484848484848485",
+        "benchmark_gap_percentage_points": "-13.23151515151515151515151515"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 34,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "82.35294117647058823529411765",
+        "benchmark_gap_percentage_points": "-15.72705882352941176470588235"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 35,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "85.71428571428571428571428571",
+        "benchmark_gap_percentage_points": "-12.36571428571428571428571429"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 36,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "86.11111111111111111111111111",
+        "benchmark_gap_percentage_points": "-11.96888888888888888888888889"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 37,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "83.78378378378378378378378378",
+        "benchmark_gap_percentage_points": "-14.29621621621621621621621622"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 38,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "81.57894736842105263157894737",
+        "benchmark_gap_percentage_points": "-16.50105263157894736842105263"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 39,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "84.61538461538461538461538462",
+        "benchmark_gap_percentage_points": "-13.46461538461538461538461538"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 40,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "82.5",
+        "benchmark_gap_percentage_points": "-15.58"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 41,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "80.48780487804878048780487805",
+        "benchmark_gap_percentage_points": "-17.59219512195121951219512195"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 42,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "83.33333333333333333333333333",
+        "benchmark_gap_percentage_points": "-14.74666666666666666666666667"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 43,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "81.39534883720930232558139535",
+        "benchmark_gap_percentage_points": "-16.68465116279069767441860465"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 44,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "79.54545454545454545454545455",
+        "benchmark_gap_percentage_points": "-18.53454545454545454545454545"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 45,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "80",
+        "benchmark_gap_percentage_points": "-18.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 46,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "82.60869565217391304347826087",
+        "benchmark_gap_percentage_points": "-15.47130434782608695652173913"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 47,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "80.85106382978723404255319149",
+        "benchmark_gap_percentage_points": "-17.22893617021276595744680851"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 48,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "79.16666666666666666666666667",
+        "benchmark_gap_percentage_points": "-18.91333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 49,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "77.55102040816326530612244898",
+        "benchmark_gap_percentage_points": "-20.52897959183673469387755102"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 50,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "78",
+        "benchmark_gap_percentage_points": "-20.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 51,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -60,
+        "cumulative_rtp_percent": "76.47058823529411764705882353",
+        "benchmark_gap_percentage_points": "-21.60941176470588235294117647"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 52,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "75",
+        "benchmark_gap_percentage_points": "-23.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 53,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "73.58490566037735849056603774",
+        "benchmark_gap_percentage_points": "-24.49509433962264150943396226"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 54,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "75.92592592592592592592592593",
+        "benchmark_gap_percentage_points": "-22.15407407407407407407407407"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 55,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "74.54545454545454545454545455",
+        "benchmark_gap_percentage_points": "-23.53454545454545454545454545"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 56,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -75,
+        "cumulative_rtp_percent": "73.21428571428571428571428571",
+        "benchmark_gap_percentage_points": "-24.86571428571428571428571429"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 57,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "75.43859649122807017543859649",
+        "benchmark_gap_percentage_points": "-22.64140350877192982456140351"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 58,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -75,
+        "cumulative_rtp_percent": "74.13793103448275862068965517",
+        "benchmark_gap_percentage_points": "-23.94206896551724137931034483"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 59,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -80,
+        "cumulative_rtp_percent": "72.88135593220338983050847458",
+        "benchmark_gap_percentage_points": "-25.19864406779661016949152542"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 60,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -85,
+        "cumulative_rtp_percent": "71.66666666666666666666666667",
+        "benchmark_gap_percentage_points": "-26.41333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 61,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -90,
+        "cumulative_rtp_percent": "70.49180327868852459016393443",
+        "benchmark_gap_percentage_points": "-27.58819672131147540983606557"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 62,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -95,
+        "cumulative_rtp_percent": "69.35483870967741935483870968",
+        "benchmark_gap_percentage_points": "-28.72516129032258064516129032"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 63,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -100,
+        "cumulative_rtp_percent": "68.25396825396825396825396825",
+        "benchmark_gap_percentage_points": "-29.82603174603174603174603175"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 64,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -105,
+        "cumulative_rtp_percent": "67.1875",
+        "benchmark_gap_percentage_points": "-30.8925"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 65,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -110,
+        "cumulative_rtp_percent": "66.15384615384615384615384615",
+        "benchmark_gap_percentage_points": "-31.92615384615384615384615385"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 66,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -110,
+        "cumulative_rtp_percent": "66.66666666666666666666666667",
+        "benchmark_gap_percentage_points": "-31.41333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 67,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -115,
+        "cumulative_rtp_percent": "65.67164179104477611940298507",
+        "benchmark_gap_percentage_points": "-32.40835820895522388059701493"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 68,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -120,
+        "cumulative_rtp_percent": "64.70588235294117647058823529",
+        "benchmark_gap_percentage_points": "-33.37411764705882352941176471"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 69,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -125,
+        "cumulative_rtp_percent": "63.76811594202898550724637681",
+        "benchmark_gap_percentage_points": "-34.31188405797101449275362319"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 70,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -130,
+        "cumulative_rtp_percent": "62.85714285714285714285714286",
+        "benchmark_gap_percentage_points": "-35.22285714285714285714285714"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 71,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -135,
+        "cumulative_rtp_percent": "61.97183098591549295774647887",
+        "benchmark_gap_percentage_points": "-36.10816901408450704225352113"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 72,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -140,
+        "cumulative_rtp_percent": "61.11111111111111111111111111",
+        "benchmark_gap_percentage_points": "-36.96888888888888888888888889"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 73,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -145,
+        "cumulative_rtp_percent": "60.27397260273972602739726027",
+        "benchmark_gap_percentage_points": "-37.80602739726027397260273973"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 74,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -150,
+        "cumulative_rtp_percent": "59.45945945945945945945945946",
+        "benchmark_gap_percentage_points": "-38.62054054054054054054054054"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 75,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -155,
+        "cumulative_rtp_percent": "58.66666666666666666666666667",
+        "benchmark_gap_percentage_points": "-39.41333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 76,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -155,
+        "cumulative_rtp_percent": "59.21052631578947368421052632",
+        "benchmark_gap_percentage_points": "-38.86947368421052631578947368"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 77,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -150,
+        "cumulative_rtp_percent": "61.03896103896103896103896104",
+        "benchmark_gap_percentage_points": "-37.04103896103896103896103896"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 78,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -145,
+        "cumulative_rtp_percent": "62.82051282051282051282051282",
+        "benchmark_gap_percentage_points": "-35.25948717948717948717948718"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 79,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -145,
+        "cumulative_rtp_percent": "63.29113924050632911392405063",
+        "benchmark_gap_percentage_points": "-34.78886075949367088607594937"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 80,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -150,
+        "cumulative_rtp_percent": "62.5",
+        "benchmark_gap_percentage_points": "-35.58"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 81,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -155,
+        "cumulative_rtp_percent": "61.72839506172839506172839506",
+        "benchmark_gap_percentage_points": "-36.35160493827160493827160494"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 82,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -160,
+        "cumulative_rtp_percent": "60.97560975609756097560975610",
+        "benchmark_gap_percentage_points": "-37.10439024390243902439024390"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 83,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -165,
+        "cumulative_rtp_percent": "60.24096385542168674698795181",
+        "benchmark_gap_percentage_points": "-37.83903614457831325301204819"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 84,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -170,
+        "cumulative_rtp_percent": "59.52380952380952380952380952",
+        "benchmark_gap_percentage_points": "-38.55619047619047619047619048"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 85,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -175,
+        "cumulative_rtp_percent": "58.82352941176470588235294118",
+        "benchmark_gap_percentage_points": "-39.25647058823529411764705882"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 86,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -170,
+        "cumulative_rtp_percent": "60.46511627906976744186046512",
+        "benchmark_gap_percentage_points": "-37.61488372093023255813953488"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 87,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -150,
+        "cumulative_rtp_percent": "65.51724137931034482758620690",
+        "benchmark_gap_percentage_points": "-32.56275862068965517241379310"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 88,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -145,
+        "cumulative_rtp_percent": "67.04545454545454545454545455",
+        "benchmark_gap_percentage_points": "-31.03454545454545454545454545"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 89,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -145,
+        "cumulative_rtp_percent": "67.41573033707865168539325843",
+        "benchmark_gap_percentage_points": "-30.66426966292134831460674157"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 90,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -125,
+        "cumulative_rtp_percent": "72.22222222222222222222222222",
+        "benchmark_gap_percentage_points": "-25.85777777777777777777777778"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 91,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -120,
+        "cumulative_rtp_percent": "73.62637362637362637362637363",
+        "benchmark_gap_percentage_points": "-24.45362637362637362637362637"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 92,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -125,
+        "cumulative_rtp_percent": "72.82608695652173913043478261",
+        "benchmark_gap_percentage_points": "-25.25391304347826086956521739"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 93,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -105,
+        "cumulative_rtp_percent": "77.41935483870967741935483871",
+        "benchmark_gap_percentage_points": "-20.66064516129032258064516129"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 94,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -110,
+        "cumulative_rtp_percent": "76.59574468085106382978723404",
+        "benchmark_gap_percentage_points": "-21.48425531914893617021276596"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 95,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -105,
+        "cumulative_rtp_percent": "77.89473684210526315789473684",
+        "benchmark_gap_percentage_points": "-20.18526315789473684210526316"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 96,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "97.91666666666666666666666667",
+        "benchmark_gap_percentage_points": "-0.16333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 97,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "97.93814432989690721649484536",
+        "benchmark_gap_percentage_points": "-0.14185567010309278350515464"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 98,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "96.93877551020408163265306122",
+        "benchmark_gap_percentage_points": "-1.14122448979591836734693878"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 99,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "95.95959595959595959595959596",
+        "benchmark_gap_percentage_points": "-2.12040404040404040404040404"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 100,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "95",
+        "benchmark_gap_percentage_points": "-3.08"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 101,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "94.05940594059405940594059406",
+        "benchmark_gap_percentage_points": "-4.02059405940594059405940594"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 102,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "93.13725490196078431372549020",
+        "benchmark_gap_percentage_points": "-4.94274509803921568627450980"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 103,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "92.23300970873786407766990291",
+        "benchmark_gap_percentage_points": "-5.84699029126213592233009709"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 104,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "91.34615384615384615384615385",
+        "benchmark_gap_percentage_points": "-6.73384615384615384615384615"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 105,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "90.47619047619047619047619048",
+        "benchmark_gap_percentage_points": "-7.60380952380952380952380952"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 106,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "94.33962264150943396226415094",
+        "benchmark_gap_percentage_points": "-3.74037735849056603773584906"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 107,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "93.45794392523364485981308411",
+        "benchmark_gap_percentage_points": "-4.62205607476635514018691589"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 108,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "92.59259259259259259259259259",
+        "benchmark_gap_percentage_points": "-5.48740740740740740740740741"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 109,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "93.57798165137614678899082569",
+        "benchmark_gap_percentage_points": "-4.50201834862385321100917431"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 110,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "92.72727272727272727272727273",
+        "benchmark_gap_percentage_points": "-5.35272727272727272727272727"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 111,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "91.89189189189189189189189189",
+        "benchmark_gap_percentage_points": "-6.18810810810810810810810811"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 112,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "91.07142857142857142857142857",
+        "benchmark_gap_percentage_points": "-7.00857142857142857142857143"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 113,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "91.15044247787610619469026549",
+        "benchmark_gap_percentage_points": "-6.92955752212389380530973451"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 114,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "90.35087719298245614035087719",
+        "benchmark_gap_percentage_points": "-7.72912280701754385964912281"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 115,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -60,
+        "cumulative_rtp_percent": "89.56521739130434782608695652",
+        "benchmark_gap_percentage_points": "-8.51478260869565217391304348"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 116,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "88.79310344827586206896551724",
+        "benchmark_gap_percentage_points": "-9.28689655172413793103448276"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 117,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "88.03418803418803418803418803",
+        "benchmark_gap_percentage_points": "-10.04581196581196581196581197"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 118,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "88.13559322033898305084745763",
+        "benchmark_gap_percentage_points": "-9.94440677966101694915254237"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 119,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "89.07563025210084033613445378",
+        "benchmark_gap_percentage_points": "-9.00436974789915966386554622"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 120,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "89.16666666666666666666666667",
+        "benchmark_gap_percentage_points": "-8.91333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 121,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "92.56198347107438016528925620",
+        "benchmark_gap_percentage_points": "-5.51801652892561983471074380"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 122,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "91.80327868852459016393442623",
+        "benchmark_gap_percentage_points": "-6.27672131147540983606557377"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 123,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "91.86991869918699186991869919",
+        "benchmark_gap_percentage_points": "-6.21008130081300813008130081"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 124,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "91.12903225806451612903225806",
+        "benchmark_gap_percentage_points": "-6.95096774193548387096774194"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 125,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "94.4",
+        "benchmark_gap_percentage_points": "-3.68"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 126,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "93.65079365079365079365079365",
+        "benchmark_gap_percentage_points": "-4.42920634920634920634920635"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 127,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "92.91338582677165354330708661",
+        "benchmark_gap_percentage_points": "-5.16661417322834645669291339"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 128,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "92.1875",
+        "benchmark_gap_percentage_points": "-5.8925"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 129,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "92.24806201550387596899224806",
+        "benchmark_gap_percentage_points": "-5.83193798449612403100775194"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 130,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "91.53846153846153846153846154",
+        "benchmark_gap_percentage_points": "-6.54153846153846153846153846"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 131,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -60,
+        "cumulative_rtp_percent": "90.83969465648854961832061069",
+        "benchmark_gap_percentage_points": "-7.24030534351145038167938931"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 132,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "90.15151515151515151515151515",
+        "benchmark_gap_percentage_points": "-7.92848484848484848484848485"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 133,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "89.47368421052631578947368421",
+        "benchmark_gap_percentage_points": "-8.60631578947368421052631579"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 134,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -75,
+        "cumulative_rtp_percent": "88.80597014925373134328358209",
+        "benchmark_gap_percentage_points": "-9.27402985074626865671641791"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 135,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -75,
+        "cumulative_rtp_percent": "88.88888888888888888888888889",
+        "benchmark_gap_percentage_points": "-9.19111111111111111111111111"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 136,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -70,
+        "cumulative_rtp_percent": "89.70588235294117647058823529",
+        "benchmark_gap_percentage_points": "-8.37411764705882352941176471"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 137,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -75,
+        "cumulative_rtp_percent": "89.05109489051094890510948905",
+        "benchmark_gap_percentage_points": "-9.02890510948905109489051095"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 138,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "92.02898550724637681159420290",
+        "benchmark_gap_percentage_points": "-6.05101449275362318840579710"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 139,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "94.96402877697841726618705036",
+        "benchmark_gap_percentage_points": "-3.11597122302158273381294964"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 140,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "95.71428571428571428571428571",
+        "benchmark_gap_percentage_points": "-2.36571428571428571428571429"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 141,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "98.58156028368794326241134752",
+        "benchmark_gap_percentage_points": "0.50156028368794326241134752"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 142,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "97.88732394366197183098591549",
+        "benchmark_gap_percentage_points": "-0.19267605633802816901408451"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 143,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.20279720279720279720279720",
+        "benchmark_gap_percentage_points": "-0.87720279720279720279720280"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 144,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "96.52777777777777777777777778",
+        "benchmark_gap_percentage_points": "-1.55222222222222222222222222"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 145,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "96.55172413793103448275862069",
+        "benchmark_gap_percentage_points": "-1.52827586206896551724137931"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 146,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "95.89041095890410958904109589",
+        "benchmark_gap_percentage_points": "-2.18958904109589041095890411"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 147,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "95.23809523809523809523809524",
+        "benchmark_gap_percentage_points": "-2.84190476190476190476190476"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 148,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "94.59459459459459459459459459",
+        "benchmark_gap_percentage_points": "-3.48540540540540540540540541"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 149,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.31543624161073825503355705",
+        "benchmark_gap_percentage_points": "-0.76456375838926174496644295"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 150,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "96.66666666666666666666666667",
+        "benchmark_gap_percentage_points": "-1.41333333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 151,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "96.02649006622516556291390728",
+        "benchmark_gap_percentage_points": "-2.05350993377483443708609272"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 152,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "96.71052631578947368421052632",
+        "benchmark_gap_percentage_points": "-1.36947368421052631578947368"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 153,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "96.07843137254901960784313725",
+        "benchmark_gap_percentage_points": "-2.00156862745098039215686275"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 154,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "98.70129870129870129870129870",
+        "benchmark_gap_percentage_points": "0.62129870129870129870129870"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 155,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "98.06451612903225806451612903",
+        "benchmark_gap_percentage_points": "-0.01548387096774193548387097"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 156,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "98.07692307692307692307692308",
+        "benchmark_gap_percentage_points": "-0.00307692307692307692307692"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 157,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.45222929936305732484076433",
+        "benchmark_gap_percentage_points": "-0.62777070063694267515923567"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 158,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "96.83544303797468354430379747",
+        "benchmark_gap_percentage_points": "-1.24455696202531645569620253"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 159,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "96.85534591194968553459119497",
+        "benchmark_gap_percentage_points": "-1.22465408805031446540880503"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 160,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.5",
+        "benchmark_gap_percentage_points": "-0.58"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 161,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": 0,
+        "cumulative_rtp_percent": "100",
+        "benchmark_gap_percentage_points": "1.92"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 162,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -5,
+        "cumulative_rtp_percent": "99.38271604938271604938271605",
+        "benchmark_gap_percentage_points": "1.30271604938271604938271605"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 163,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -10,
+        "cumulative_rtp_percent": "98.77300613496932515337423313",
+        "benchmark_gap_percentage_points": "0.69300613496932515337423313"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 164,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "98.17073170731707317073170732",
+        "benchmark_gap_percentage_points": "0.09073170731707317073170732"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 165,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.57575757575757575757575758",
+        "benchmark_gap_percentage_points": "-0.50424242424242424242424242"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 166,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "98.19277108433734939759036145",
+        "benchmark_gap_percentage_points": "0.11277108433734939759036145"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 167,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.60479041916167664670658683",
+        "benchmark_gap_percentage_points": "-0.47520958083832335329341317"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 168,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "97.02380952380952380952380952",
+        "benchmark_gap_percentage_points": "-1.05619047619047619047619048"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 169,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "96.44970414201183431952662722",
+        "benchmark_gap_percentage_points": "-1.63029585798816568047337278"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 170,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "95.88235294117647058823529412",
+        "benchmark_gap_percentage_points": "-2.19764705882352941176470588"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 171,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -15,
+        "cumulative_rtp_percent": "98.24561403508771929824561404",
+        "benchmark_gap_percentage_points": "0.16561403508771929824561404"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 172,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.67441860465116279069767442",
+        "benchmark_gap_percentage_points": "-0.40558139534883720930232558"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 173,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "97.10982658959537572254335260",
+        "benchmark_gap_percentage_points": "-0.97017341040462427745664740"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 174,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "97.12643678160919540229885057",
+        "benchmark_gap_percentage_points": "-0.95356321839080459770114943"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 175,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "96.57142857142857142857142857",
+        "benchmark_gap_percentage_points": "-1.50857142857142857142857143"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 176,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "96.02272727272727272727272727",
+        "benchmark_gap_percentage_points": "-2.05727272727272727272727273"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 177,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.48022598870056497175141243",
+        "benchmark_gap_percentage_points": "-2.59977401129943502824858757"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 178,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.50561797752808988764044944",
+        "benchmark_gap_percentage_points": "-2.57438202247191011235955056"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 179,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "96.08938547486033519553072626",
+        "benchmark_gap_percentage_points": "-1.99061452513966480446927374"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 180,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.55555555555555555555555556",
+        "benchmark_gap_percentage_points": "-2.52444444444444444444444444"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 181,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "95.02762430939226519337016575",
+        "benchmark_gap_percentage_points": "-3.05237569060773480662983425"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 182,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.60439560439560439560439560",
+        "benchmark_gap_percentage_points": "-2.47560439560439560439560440"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 183,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.81420765027322404371584699",
+        "benchmark_gap_percentage_points": "-0.26579234972677595628415301"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 184,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "97.28260869565217391304347826",
+        "benchmark_gap_percentage_points": "-0.79739130434782608695652174"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 185,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "96.75675675675675675675675676",
+        "benchmark_gap_percentage_points": "-1.32324324324324324324324324"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 186,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "96.23655913978494623655913978",
+        "benchmark_gap_percentage_points": "-1.84344086021505376344086022"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 187,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.72192513368983957219251337",
+        "benchmark_gap_percentage_points": "-2.35807486631016042780748663"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 188,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "95.21276595744680851063829787",
+        "benchmark_gap_percentage_points": "-2.86723404255319148936170213"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 189,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -50,
+        "cumulative_rtp_percent": "94.70899470899470899470899471",
+        "benchmark_gap_percentage_points": "-3.37100529100529100529100529"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 190,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -55,
+        "cumulative_rtp_percent": "94.21052631578947368421052632",
+        "benchmark_gap_percentage_points": "-3.86947368421052631578947368"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 191,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -60,
+        "cumulative_rtp_percent": "93.71727748691099476439790576",
+        "benchmark_gap_percentage_points": "-4.36272251308900523560209424"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 192,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -65,
+        "cumulative_rtp_percent": "93.22916666666666666666666667",
+        "benchmark_gap_percentage_points": "-4.85083333333333333333333333"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 193,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -60,
+        "cumulative_rtp_percent": "93.78238341968911917098445596",
+        "benchmark_gap_percentage_points": "-4.29761658031088082901554404"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 194,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.87628865979381443298969072",
+        "benchmark_gap_percentage_points": "-2.20371134020618556701030928"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 195,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -20,
+        "cumulative_rtp_percent": "97.94871794871794871794871795",
+        "benchmark_gap_percentage_points": "-0.13128205128205128205128205"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 196,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -25,
+        "cumulative_rtp_percent": "97.44897959183673469387755102",
+        "benchmark_gap_percentage_points": "-0.63102040816326530612244898"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 197,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -30,
+        "cumulative_rtp_percent": "96.95431472081218274111675127",
+        "benchmark_gap_percentage_points": "-1.12568527918781725888324873"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 198,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -35,
+        "cumulative_rtp_percent": "96.46464646464646464646464646",
+        "benchmark_gap_percentage_points": "-1.61535353535353535353535354"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 199,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -40,
+        "cumulative_rtp_percent": "95.97989949748743718592964824",
+        "benchmark_gap_percentage_points": "-2.10010050251256281407035176"
+      },
+      {
+        "session_id": "SYNTHETIC_SCALE_SESSION",
+        "round_number": 200,
+        "new_session": false,
+        "gap_before": false,
+        "observed_cumulative_profit_minor": -45,
+        "cumulative_rtp_percent": "95.5",
+        "benchmark_gap_percentage_points": "-2.58"
+      }
+    ],
+    "confidence_intervals": {
+      "level": 0.95,
+      "rtp_percent": [
+        64.5,
+        130.5
+      ],
+      "hit_rate": [
+        0.2546232099022851,
+        0.3823495608573036
+      ],
+      "profitable_spin_rate": [
+        0.15486176203836208,
+        0.26625698052422514
+      ],
+      "seed": 20261221,
+      "resamples": 2000,
+      "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+      "assume_iid": true,
+      "suppression_reason": null,
+      "limitations": [
+        "Conditional on the stated IID assumption and fixed collection design.",
+        "Bootstrap cannot recover rare payout tails absent from the sample.",
+        "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+        "Thirty rounds is a suppression threshold, not proof of adequate power."
+      ]
+    },
+    "progress": {
+      "experiment_id": "synthetic_scale",
+      "evidence_kind": "synthetic",
+      "configuration_id": "SYNTHETIC_TOY_SCALE_V1",
+      "completed_rounds": 200,
+      "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+      "expected_rounds": 200,
+      "missing_records": 0,
+      "coverage_bounds_known": true,
+      "data_completeness": 1.0,
+      "coverage_complete": true,
+      "unresolved_extraction_errors": 0,
+      "historical_extraction_errors": 0,
+      "elapsed_wall_seconds": 0.115028,
+      "elapsed_ingestion_seconds": 0.038955909985816106,
+      "elapsed_gameplay_seconds": null,
+      "verified_prefix_rounds": 200,
+      "target_spins": 20000,
+      "target_complete": false,
+      "sessions": [
+        {
+          "session_id": "SYNTHETIC_SCALE_SESSION",
+          "first_round": 1,
+          "expected_last_round": 200,
+          "observed_rounds": 200,
+          "missing_ranges": [],
+          "bounds_evidence": "SYNTHETIC generated prefix; no provider settlement claim."
+        }
+      ],
+      "checkpoints": [
+        {
+          "spins": 200,
+          "reached": true
+        },
+        {
+          "spins": 500,
+          "reached": false
+        },
+        {
+          "spins": 1000,
+          "reached": false
+        },
+        {
+          "spins": 2000,
+          "reached": false
+        },
+        {
+          "spins": 20000,
+          "reached": false
+        }
+      ]
+    },
+    "warnings": [
+      "SYNTHETIC FIXTURE: these are not game observations.",
+      "The experiment target has not been completed, even if the declared analysis scope is complete.",
+      "Loaded benchmark is configuration metadata, not a demonstrated sample expectation guarantee.",
+      "History-visible rows are not independently certified as final for bonus or interrupted rounds.",
+      "Trajectory order is declared session order then round number; timestamps are not used to invent cross-session ordering.",
+      "Return per 100 is currency-normalized; EUR credits were not converted to USD."
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "real_api_requests": 42,
+  "input_tokens": 87808,
+  "output_tokens": 770,
+  "cached_input_tokens": 0,
+  "cache_write_tokens": 64718,
+  "cache_write_30m_tokens": 64718,
+  "cache_write_12h_tokens": 0,
+  "active_execution_seconds": 71.06580010501784,
+  "api_errors": 0,
+  "estimated_api_cost_usd": "0.2156750",
+  "model": "gpt-6.2-sol",
+  "all_four_passed": true,
+  "tool_failures": [
+    {
+      "scenario": "synthetic-200",
+      "arguments": {},
+      "at": "2026-12-21T09:53:44.665822+00:00",
+      "decision": "failed",
+      "error": {
+        "reason": "Diagnose evidence before analysis",
+        "type": "DataError"
+      },
+      "node": "execute",
+      "tool": "calculate_statistics"
+    },
+    {
+      "scenario": "interrupted-recovery",
+      "arguments": {},
+      "at": "2026-12-21T09:54:35.111874+00:00",
+      "decision": "failed",
+      "error": {
+        "reason": "Diagnose evidence before analysis",
+        "type": "DataError"
+      },
+      "node": "execute",
+      "tool": "calculate_statistics"
+    }
+  ],
+  "tool_sequences": {
+    "synthetic-200": [
+      {
+        "tool": "configure_experiment",
+        "outcome": "success"
+      },
+      {
+        "tool": "discover_sources",
+        "outcome": "success"
+      },
+      {
+        "tool": "load_dataset",
+        "outcome": "success"
+      },
+      {
+        "tool": "inspect_progress",
+        "outcome": "success"
+      },
+      {
+        "tool": "validate_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "calculate_statistics",
+        "outcome": "failed"
+      },
+      {
+        "tool": "diagnose_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "calculate_statistics",
+        "outcome": "success"
+      },
+      {
+        "tool": "compare_checkpoints",
+        "outcome": "success"
+      },
+      {
+        "tool": "interpret_results",
+        "outcome": "success"
+      },
+      {
+        "tool": "generate_report",
+        "outcome": "success"
+      }
+    ],
+    "observed-incomplete": [
+      {
+        "tool": "configure_experiment",
+        "outcome": "success"
+      },
+      {
+        "tool": "discover_sources",
+        "outcome": "success"
+      },
+      {
+        "tool": "load_dataset",
+        "outcome": "success"
+      },
+      {
+        "tool": "inspect_progress",
+        "outcome": "success"
+      },
+      {
+        "tool": "validate_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "diagnose_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "calculate_statistics",
+        "outcome": "success"
+      },
+      {
+        "tool": "compare_checkpoints",
+        "outcome": "success"
+      },
+      {
+        "tool": "interpret_results",
+        "outcome": "success"
+      },
+      {
+        "tool": "generate_report",
+        "outcome": "success"
+      }
+    ],
+    "insufficient-20000": [
+      {
+        "tool": "configure_experiment",
+        "outcome": "success"
+      },
+      {
+        "tool": "discover_sources",
+        "outcome": "success"
+      },
+      {
+        "tool": "load_dataset",
+        "outcome": "success"
+      },
+      {
+        "tool": "inspect_progress",
+        "outcome": "success"
+      },
+      {
+        "tool": "validate_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "diagnose_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "calculate_statistics",
+        "outcome": "success"
+      },
+      {
+        "tool": "compare_checkpoints",
+        "outcome": "success"
+      },
+      {
+        "tool": "interpret_results",
+        "outcome": "success"
+      },
+      {
+        "tool": "generate_report",
+        "outcome": "success"
+      }
+    ],
+    "interrupted-recovery": [
+      {
+        "tool": "configure_experiment",
+        "outcome": "success"
+      },
+      {
+        "tool": "discover_sources",
+        "outcome": "success"
+      },
+      {
+        "tool": "load_dataset",
+        "outcome": "success"
+      },
+      {
+        "tool": "inspect_progress",
+        "outcome": "success"
+      },
+      {
+        "tool": "validate_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "calculate_statistics",
+        "outcome": "failed"
+      },
+      {
+        "tool": "diagnose_data",
+        "outcome": "success"
+      },
+      {
+        "tool": "calculate_statistics",
+        "outcome": "success"
+      },
+      {
+        "tool": "compare_checkpoints",
+        "outcome": "success"
+      },
+      {
+        "tool": "interpret_results",
+        "outcome": "success"
+      },
+      {
+        "tool": "generate_report",
+        "outcome": "success"
+      }
+    ]
+  }
+}

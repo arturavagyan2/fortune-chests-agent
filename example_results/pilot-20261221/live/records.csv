@@ -1,0 +1,2 @@
+game,session_id,round_number,currency,wager_minor,payout_minor,time_display_raw,configuration_id,evidence_kind,coverage_complete
+Fortune Chests,PILOT_SESSION_20261221,1,EUR,5,0,"12/21/2026, 3:03:06 PM",PILOT_DEMO_20261221,observed,True

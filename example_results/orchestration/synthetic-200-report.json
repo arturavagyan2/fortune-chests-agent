@@ -1,0 +1,2124 @@
+{
+  "execution_mode": "offline",
+  "execution_backend": "deterministic_offline_policy",
+  "real_llm_execution": false,
+  "real_llm_calls": 0,
+  "run_id": "synthetic-200",
+  "status": "target_complete",
+  "request": "Analyze 200 Fortune Chests demo spins and compare statistical checkpoints.",
+  "configuration": {
+    "target_spins": 200,
+    "benchmark_percent": "98.08",
+    "return_unit": 100,
+    "currency_interpretation": "per 100 wager units; no EUR/USD conversion",
+    "checkpoints": [
+      200,
+      500,
+      1000,
+      2000,
+      20000
+    ]
+  },
+  "evidence_report": {
+    "status": "complete_declared_scope",
+    "reason": null,
+    "validation": {
+      "valid_complete_sample": true,
+      "sqlite_integrity": "ok",
+      "foreign_key_errors": [],
+      "progress": {
+        "experiment_id": "synthetic_agent_200",
+        "evidence_kind": "synthetic",
+        "configuration_id": "SYNTHETIC_AGENT_200",
+        "completed_rounds": 200,
+        "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+        "expected_rounds": 200,
+        "missing_records": 0,
+        "coverage_bounds_known": true,
+        "data_completeness": 1.0,
+        "coverage_complete": true,
+        "unresolved_extraction_errors": 0,
+        "historical_extraction_errors": 0,
+        "elapsed_wall_seconds": 0.588358,
+        "elapsed_ingestion_seconds": 0.012445234984625131,
+        "elapsed_gameplay_seconds": null,
+        "verified_prefix_rounds": 200,
+        "target_spins": 200,
+        "target_complete": true,
+        "sessions": [
+          {
+            "session_id": "SYNTHETIC_AGENT_SESSION",
+            "first_round": 1,
+            "expected_last_round": 200,
+            "observed_rounds": 200,
+            "missing_ranges": [],
+            "bounds_evidence": "Generated fixture for orchestration success/checkpoint testing. No game was played."
+          }
+        ],
+        "checkpoints": [
+          {
+            "spins": 200,
+            "reached": true
+          },
+          {
+            "spins": 500,
+            "reached": false
+          },
+          {
+            "spins": 1000,
+            "reached": false
+          },
+          {
+            "spins": 2000,
+            "reached": false
+          },
+          {
+            "spins": 20000,
+            "reached": false
+          }
+        ]
+      },
+      "issues": []
+    },
+    "statistics": {
+      "experiment_id": "synthetic_agent_200",
+      "configuration_id": "SYNTHETIC_AGENT_200",
+      "evidence_kind": "synthetic",
+      "currency": "EUR",
+      "minor_units_per_unit": 100,
+      "scope": "complete_declared_ranges",
+      "coverage_complete": true,
+      "target_complete": true,
+      "round_count": 200,
+      "total_wagered_minor": 1000,
+      "total_payout_minor": 1000,
+      "net_profit_minor": 0,
+      "empirical_rtp_percent": "100",
+      "gross_return_per_100_wagered": "100",
+      "net_return_per_100_wagered": "0",
+      "hit_rate": "0.5",
+      "profitable_spin_rate": "0.5",
+      "payout_distribution_minor": [
+        {
+          "payout_minor": 0,
+          "count": 100
+        },
+        {
+          "payout_minor": 10,
+          "count": 100
+        }
+      ],
+      "payout_multiple_distribution": {
+        "zero": 100,
+        "0_to_1_exclusive": 0,
+        "exactly_1": 0,
+        "1_to_5_exclusive": 100,
+        "5_to_20": 0,
+        "20_to_100": 0,
+        "100_plus": 0
+      },
+      "sample_stddev_payout_multiple": 1.002509414234171,
+      "sample_stddev_net_profit_minor": 5.0125470711708555,
+      "maximum_drawdown_minor": 5,
+      "observed_subsequence_drawdown_minor": 5,
+      "benchmark_percent": "98.08",
+      "benchmark_gap_percentage_points": "1.92",
+      "convergence_interpretation": "descriptive gap only; approaching or matching the benchmark is not guaranteed",
+      "cumulative_path": [
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 1,
+          "new_session": true,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "0",
+          "benchmark_gap_percentage_points": "-98.08"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 2,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 3,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "66.66666666666666666666666667",
+          "benchmark_gap_percentage_points": "-31.41333333333333333333333333"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 4,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 5,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "80",
+          "benchmark_gap_percentage_points": "-18.08"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 6,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 7,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "85.71428571428571428571428571",
+          "benchmark_gap_percentage_points": "-12.36571428571428571428571429"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 8,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 9,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "88.88888888888888888888888889",
+          "benchmark_gap_percentage_points": "-9.19111111111111111111111111"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 10,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 11,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "90.90909090909090909090909091",
+          "benchmark_gap_percentage_points": "-7.17090909090909090909090909"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 12,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 13,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "92.30769230769230769230769231",
+          "benchmark_gap_percentage_points": "-5.77230769230769230769230769"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 14,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 15,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "93.33333333333333333333333333",
+          "benchmark_gap_percentage_points": "-4.74666666666666666666666667"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 16,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 17,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "94.11764705882352941176470588",
+          "benchmark_gap_percentage_points": "-3.96235294117647058823529412"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 18,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 19,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "94.73684210526315789473684211",
+          "benchmark_gap_percentage_points": "-3.34315789473684210526315789"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 20,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 21,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "95.23809523809523809523809524",
+          "benchmark_gap_percentage_points": "-2.84190476190476190476190476"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 22,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 23,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "95.65217391304347826086956522",
+          "benchmark_gap_percentage_points": "-2.42782608695652173913043478"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 24,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 25,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "96",
+          "benchmark_gap_percentage_points": "-2.08"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 26,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 27,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "96.29629629629629629629629630",
+          "benchmark_gap_percentage_points": "-1.78370370370370370370370370"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 28,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 29,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "96.55172413793103448275862069",
+          "benchmark_gap_percentage_points": "-1.52827586206896551724137931"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 30,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 31,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "96.77419354838709677419354839",
+          "benchmark_gap_percentage_points": "-1.30580645161290322580645161"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 32,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 33,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "96.96969696969696969696969697",
+          "benchmark_gap_percentage_points": "-1.11030303030303030303030303"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 34,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 35,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.14285714285714285714285714",
+          "benchmark_gap_percentage_points": "-0.93714285714285714285714286"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 36,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 37,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.29729729729729729729729730",
+          "benchmark_gap_percentage_points": "-0.78270270270270270270270270"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 38,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 39,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.43589743589743589743589744",
+          "benchmark_gap_percentage_points": "-0.64410256410256410256410256"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 40,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 41,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.56097560975609756097560976",
+          "benchmark_gap_percentage_points": "-0.51902439024390243902439024"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 42,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 43,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.67441860465116279069767442",
+          "benchmark_gap_percentage_points": "-0.40558139534883720930232558"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 44,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 45,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.77777777777777777777777778",
+          "benchmark_gap_percentage_points": "-0.30222222222222222222222222"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 46,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 47,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.87234042553191489361702128",
+          "benchmark_gap_percentage_points": "-0.20765957446808510638297872"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 48,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 49,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "97.95918367346938775510204082",
+          "benchmark_gap_percentage_points": "-0.12081632653061224489795918"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 50,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 51,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.03921568627450980392156863",
+          "benchmark_gap_percentage_points": "-0.04078431372549019607843137"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 52,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 53,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.11320754716981132075471698",
+          "benchmark_gap_percentage_points": "0.03320754716981132075471698"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 54,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 55,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.18181818181818181818181818",
+          "benchmark_gap_percentage_points": "0.10181818181818181818181818"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 56,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 57,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.24561403508771929824561404",
+          "benchmark_gap_percentage_points": "0.16561403508771929824561404"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 58,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 59,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.30508474576271186440677966",
+          "benchmark_gap_percentage_points": "0.22508474576271186440677966"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 60,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 61,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.36065573770491803278688525",
+          "benchmark_gap_percentage_points": "0.28065573770491803278688525"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 62,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 63,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.41269841269841269841269841",
+          "benchmark_gap_percentage_points": "0.33269841269841269841269841"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 64,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 65,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.46153846153846153846153846",
+          "benchmark_gap_percentage_points": "0.38153846153846153846153846"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 66,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 67,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.50746268656716417910447761",
+          "benchmark_gap_percentage_points": "0.42746268656716417910447761"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 68,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 69,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.55072463768115942028985507",
+          "benchmark_gap_percentage_points": "0.47072463768115942028985507"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 70,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 71,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.59154929577464788732394366",
+          "benchmark_gap_percentage_points": "0.51154929577464788732394366"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 72,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 73,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.63013698630136986301369863",
+          "benchmark_gap_percentage_points": "0.55013698630136986301369863"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 74,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 75,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.66666666666666666666666667",
+          "benchmark_gap_percentage_points": "0.58666666666666666666666667"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 76,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 77,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.70129870129870129870129870",
+          "benchmark_gap_percentage_points": "0.62129870129870129870129870"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 78,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 79,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.73417721518987341772151899",
+          "benchmark_gap_percentage_points": "0.65417721518987341772151899"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 80,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 81,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.76543209876543209876543210",
+          "benchmark_gap_percentage_points": "0.68543209876543209876543210"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 82,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 83,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.79518072289156626506024096",
+          "benchmark_gap_percentage_points": "0.71518072289156626506024096"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 84,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 85,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.82352941176470588235294118",
+          "benchmark_gap_percentage_points": "0.74352941176470588235294118"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 86,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 87,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.85057471264367816091954023",
+          "benchmark_gap_percentage_points": "0.77057471264367816091954023"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 88,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 89,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.87640449438202247191011236",
+          "benchmark_gap_percentage_points": "0.79640449438202247191011236"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 90,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 91,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.90109890109890109890109890",
+          "benchmark_gap_percentage_points": "0.82109890109890109890109890"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 92,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 93,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.92473118279569892473118280",
+          "benchmark_gap_percentage_points": "0.84473118279569892473118280"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 94,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 95,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.94736842105263157894736842",
+          "benchmark_gap_percentage_points": "0.86736842105263157894736842"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 96,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 97,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.96907216494845360824742268",
+          "benchmark_gap_percentage_points": "0.88907216494845360824742268"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 98,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 99,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "98.98989898989898989898989899",
+          "benchmark_gap_percentage_points": "0.90989898989898989898989899"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 100,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 101,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.00990099009900990099009901",
+          "benchmark_gap_percentage_points": "0.92990099009900990099009901"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 102,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 103,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.02912621359223300970873786",
+          "benchmark_gap_percentage_points": "0.94912621359223300970873786"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 104,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 105,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.04761904761904761904761905",
+          "benchmark_gap_percentage_points": "0.96761904761904761904761905"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 106,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 107,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.06542056074766355140186916",
+          "benchmark_gap_percentage_points": "0.98542056074766355140186916"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 108,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 109,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.08256880733944954128440367",
+          "benchmark_gap_percentage_points": "1.00256880733944954128440367"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 110,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 111,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.09909909909909909909909910",
+          "benchmark_gap_percentage_points": "1.01909909909909909909909910"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 112,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 113,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.11504424778761061946902655",
+          "benchmark_gap_percentage_points": "1.03504424778761061946902655"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 114,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 115,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.13043478260869565217391304",
+          "benchmark_gap_percentage_points": "1.05043478260869565217391304"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 116,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 117,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.14529914529914529914529915",
+          "benchmark_gap_percentage_points": "1.06529914529914529914529915"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 118,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 119,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.15966386554621848739495798",
+          "benchmark_gap_percentage_points": "1.07966386554621848739495798"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 120,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 121,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.17355371900826446280991736",
+          "benchmark_gap_percentage_points": "1.09355371900826446280991736"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 122,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 123,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.18699186991869918699186992",
+          "benchmark_gap_percentage_points": "1.10699186991869918699186992"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 124,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 125,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.2",
+          "benchmark_gap_percentage_points": "1.12"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 126,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 127,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.21259842519685039370078740",
+          "benchmark_gap_percentage_points": "1.13259842519685039370078740"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 128,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 129,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.22480620155038759689922481",
+          "benchmark_gap_percentage_points": "1.14480620155038759689922481"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 130,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 131,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.23664122137404580152671756",
+          "benchmark_gap_percentage_points": "1.15664122137404580152671756"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 132,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 133,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.24812030075187969924812030",
+          "benchmark_gap_percentage_points": "1.16812030075187969924812030"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 134,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 135,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.25925925925925925925925926",
+          "benchmark_gap_percentage_points": "1.17925925925925925925925926"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 136,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 137,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.27007299270072992700729927",
+          "benchmark_gap_percentage_points": "1.19007299270072992700729927"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 138,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 139,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.28057553956834532374100719",
+          "benchmark_gap_percentage_points": "1.20057553956834532374100719"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 140,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 141,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.29078014184397163120567376",
+          "benchmark_gap_percentage_points": "1.21078014184397163120567376"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 142,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 143,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.30069930069930069930069930",
+          "benchmark_gap_percentage_points": "1.22069930069930069930069930"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 144,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 145,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.31034482758620689655172414",
+          "benchmark_gap_percentage_points": "1.23034482758620689655172414"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 146,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 147,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.31972789115646258503401361",
+          "benchmark_gap_percentage_points": "1.23972789115646258503401361"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 148,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 149,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.32885906040268456375838926",
+          "benchmark_gap_percentage_points": "1.24885906040268456375838926"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 150,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 151,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.33774834437086092715231788",
+          "benchmark_gap_percentage_points": "1.25774834437086092715231788"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 152,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 153,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.34640522875816993464052288",
+          "benchmark_gap_percentage_points": "1.26640522875816993464052288"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 154,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 155,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.35483870967741935483870968",
+          "benchmark_gap_percentage_points": "1.27483870967741935483870968"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 156,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 157,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.36305732484076433121019108",
+          "benchmark_gap_percentage_points": "1.28305732484076433121019108"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 158,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 159,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.37106918238993710691823899",
+          "benchmark_gap_percentage_points": "1.29106918238993710691823899"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 160,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 161,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.37888198757763975155279503",
+          "benchmark_gap_percentage_points": "1.29888198757763975155279503"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 162,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 163,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.38650306748466257668711656",
+          "benchmark_gap_percentage_points": "1.30650306748466257668711656"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 164,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 165,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.39393939393939393939393939",
+          "benchmark_gap_percentage_points": "1.31393939393939393939393939"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 166,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 167,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.40119760479041916167664671",
+          "benchmark_gap_percentage_points": "1.32119760479041916167664671"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 168,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 169,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.40828402366863905325443787",
+          "benchmark_gap_percentage_points": "1.32828402366863905325443787"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 170,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 171,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.41520467836257309941520468",
+          "benchmark_gap_percentage_points": "1.33520467836257309941520468"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 172,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 173,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.42196531791907514450867052",
+          "benchmark_gap_percentage_points": "1.34196531791907514450867052"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 174,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 175,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.42857142857142857142857143",
+          "benchmark_gap_percentage_points": "1.34857142857142857142857143"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 176,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 177,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.43502824858757062146892655",
+          "benchmark_gap_percentage_points": "1.35502824858757062146892655"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 178,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 179,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.44134078212290502793296089",
+          "benchmark_gap_percentage_points": "1.36134078212290502793296089"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 180,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 181,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.44751381215469613259668508",
+          "benchmark_gap_percentage_points": "1.36751381215469613259668508"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 182,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 183,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.45355191256830601092896175",
+          "benchmark_gap_percentage_points": "1.37355191256830601092896175"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 184,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 185,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.45945945945945945945945946",
+          "benchmark_gap_percentage_points": "1.37945945945945945945945946"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 186,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 187,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.46524064171122994652406417",
+          "benchmark_gap_percentage_points": "1.38524064171122994652406417"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 188,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 189,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.47089947089947089947089947",
+          "benchmark_gap_percentage_points": "1.39089947089947089947089947"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 190,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 191,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.47643979057591623036649215",
+          "benchmark_gap_percentage_points": "1.39643979057591623036649215"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 192,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 193,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.48186528497409326424870466",
+          "benchmark_gap_percentage_points": "1.40186528497409326424870466"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 194,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 195,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.48717948717948717948717949",
+          "benchmark_gap_percentage_points": "1.40717948717948717948717949"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 196,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 197,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.49238578680203045685279188",
+          "benchmark_gap_percentage_points": "1.41238578680203045685279188"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 198,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 199,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": -5,
+          "cumulative_rtp_percent": "99.49748743718592964824120603",
+          "benchmark_gap_percentage_points": "1.41748743718592964824120603"
+        },
+        {
+          "session_id": "SYNTHETIC_AGENT_SESSION",
+          "round_number": 200,
+          "new_session": false,
+          "gap_before": false,
+          "observed_cumulative_profit_minor": 0,
+          "cumulative_rtp_percent": "100",
+          "benchmark_gap_percentage_points": "1.92"
+        }
+      ],
+      "confidence_intervals": {
+        "level": 0.95,
+        "rtp_percent": null,
+        "hit_rate": null,
+        "profitable_spin_rate": null,
+        "seed": 2026,
+        "resamples": 2000,
+        "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+        "assume_iid": false,
+        "suppression_reason": "independent identically distributed paid-round assumption not affirmed",
+        "limitations": [
+          "Conditional on the stated IID assumption and fixed collection design.",
+          "Bootstrap cannot recover rare payout tails absent from the sample.",
+          "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+          "Thirty rounds is a suppression threshold, not proof of adequate power."
+        ]
+      },
+      "progress": {
+        "experiment_id": "synthetic_agent_200",
+        "evidence_kind": "synthetic",
+        "configuration_id": "SYNTHETIC_AGENT_200",
+        "completed_rounds": 200,
+        "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+        "expected_rounds": 200,
+        "missing_records": 0,
+        "coverage_bounds_known": true,
+        "data_completeness": 1.0,
+        "coverage_complete": true,
+        "unresolved_extraction_errors": 0,
+        "historical_extraction_errors": 0,
+        "elapsed_wall_seconds": 0.590953,
+        "elapsed_ingestion_seconds": 0.012445234984625131,
+        "elapsed_gameplay_seconds": null,
+        "verified_prefix_rounds": 200,
+        "target_spins": 200,
+        "target_complete": true,
+        "sessions": [
+          {
+            "session_id": "SYNTHETIC_AGENT_SESSION",
+            "first_round": 1,
+            "expected_last_round": 200,
+            "observed_rounds": 200,
+            "missing_ranges": [],
+            "bounds_evidence": "Generated fixture for orchestration success/checkpoint testing. No game was played."
+          }
+        ],
+        "checkpoints": [
+          {
+            "spins": 200,
+            "reached": true
+          },
+          {
+            "spins": 500,
+            "reached": false
+          },
+          {
+            "spins": 1000,
+            "reached": false
+          },
+          {
+            "spins": 2000,
+            "reached": false
+          },
+          {
+            "spins": 20000,
+            "reached": false
+          }
+        ]
+      },
+      "warnings": [
+        "SYNTHETIC FIXTURE: these are not game observations.",
+        "Loaded benchmark is configuration metadata, not a demonstrated sample expectation guarantee.",
+        "History-visible rows are not independently certified as final for bonus or interrupted rounds.",
+        "Trajectory order is declared session order then round number; timestamps are not used to invent cross-session ordering.",
+        "Return per 100 is currency-normalized; EUR credits were not converted to USD."
+      ]
+    }
+  },
+  "checkpoint_comparisons": [
+    {
+      "spins": 200,
+      "reached": true,
+      "statistics": {
+        "evidence_kind": "synthetic",
+        "currency": "EUR",
+        "scope": "complete_declared_ranges",
+        "coverage_complete": true,
+        "target_complete": true,
+        "round_count": 200,
+        "total_wagered_minor": 1000,
+        "total_payout_minor": 1000,
+        "net_profit_minor": 0,
+        "empirical_rtp_percent": "100",
+        "gross_return_per_100_wagered": "100",
+        "net_return_per_100_wagered": "0",
+        "hit_rate": "0.5",
+        "profitable_spin_rate": "0.5",
+        "payout_multiple_distribution": {
+          "zero": 100,
+          "0_to_1_exclusive": 0,
+          "exactly_1": 0,
+          "1_to_5_exclusive": 100,
+          "5_to_20": 0,
+          "20_to_100": 0,
+          "100_plus": 0
+        },
+        "sample_stddev_payout_multiple": 1.002509414234171,
+        "sample_stddev_net_profit_minor": 5.0125470711708555,
+        "maximum_drawdown_minor": 5,
+        "observed_subsequence_drawdown_minor": 5,
+        "benchmark_percent": "98.08",
+        "benchmark_gap_percentage_points": "1.92",
+        "confidence_intervals": {
+          "level": 0.95,
+          "rtp_percent": null,
+          "hit_rate": null,
+          "profitable_spin_rate": null,
+          "seed": 2026,
+          "resamples": 2000,
+          "method": "paired round bootstrap ratio-of-sums; Wilson rate intervals",
+          "assume_iid": false,
+          "suppression_reason": "independent identically distributed paid-round assumption not affirmed",
+          "limitations": [
+            "Conditional on the stated IID assumption and fixed collection design.",
+            "Bootstrap cannot recover rare payout tails absent from the sample.",
+            "Repeated checkpoint intervals are not simultaneous or anytime-valid intervals.",
+            "Thirty rounds is a suppression threshold, not proof of adequate power."
+          ]
+        },
+        "warnings": [
+          "SYNTHETIC FIXTURE: these are not game observations.",
+          "Loaded benchmark is configuration metadata, not a demonstrated sample expectation guarantee.",
+          "History-visible rows are not independently certified as final for bonus or interrupted rounds.",
+          "Trajectory order is declared session order then round number; timestamps are not used to invent cross-session ordering.",
+          "Return per 100 is currency-normalized; EUR credits were not converted to USD."
+        ]
+      }
+    },
+    {
+      "spins": 500,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 1000,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 2000,
+      "reached": false,
+      "statistics": null
+    },
+    {
+      "spins": 20000,
+      "reached": false,
+      "statistics": null
+    }
+  ],
+  "interpretation": {
+    "conclusions": [
+      "benchmark_not_guaranteed",
+      "no_prediction",
+      "synthetic_data",
+      "intervals_withheld"
+    ],
+    "statements": [
+      "A theoretical benchmark does not guarantee sample convergence or future returns.",
+      "The experiment describes collected outcomes and does not predict future random outcomes.",
+      "These inputs are synthetic test fixtures, not observed game outcomes.",
+      "Population confidence intervals are withheld under the stated validation or modeling conditions."
+    ]
+  },
+  "recovery_count": 0,
+  "failure": null,
+  "source_provenance": [
+    {
+      "sha256": "606ee011e8e010454f712649122fcf17f79d305ca8b82b440b6b283d1615c7e8",
+      "format": "json",
+      "locator": "/home/artur/Documents/Codex/2026-12-19/stage-1-research-and-technical-feasibility-2/outputs/fortune_chests_agent/evidence/synthetic-agent-200/capture.json",
+      "ingested_at": "2026-12-19T14:09:36.661115+00:00"
+    }
+  ],
+  "methodology": [
+    "All arithmetic and intervals come from the existing deterministic engine.",
+    "Source benchmark is authoritative; public and loaded RTP configurations are not merged.",
+    "Return per $100 means normalized per 100 wager units; EUR observations are not converted to USD.",
+    "No individual spin or cumulative trajectory is sent to the language model.",
+    "No prediction of random future outcomes; bonus finality requires external verified settlement evidence.",
+    "Offline policy orchestration is not real LLM execution; test doubles never verify the API."
+  ],
+  "limits": [
+    "Live observation does not initiate spins and requires explicit host authorization.",
+    "History retention, actual live bonus representation and long-run collection remain separately unverified."
+  ]
+}

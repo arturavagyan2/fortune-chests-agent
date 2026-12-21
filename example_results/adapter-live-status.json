@@ -1,0 +1,49 @@
+{
+  "status": "awaiting_manual_input",
+  "recorded_at_utc": "2026-12-19T13:26:13.654581+00:00",
+  "environment": "authorized direct Endorphina virtual-money demo",
+  "entry_url": "https://endorphina.com/games/fortune-chests/play",
+  "landed_origin_path": "https://demo.endorphina.network/games-wgl/endorphina2/FortuneChests/index.html",
+  "authorization_basis": "User confirmed this demo environment is approved in this conversation",
+  "browser": "Google Chrome 159.0.8154.58, headed, Chromium sandbox enabled",
+  "initial_navigation_http_status": 200,
+  "observed_rendered_state": "Main game ready; Statistics confirms zero paid rounds",
+  "new_live_rounds_collected": 0,
+  "manual_live_pilot_complete": false,
+  "live_data_completeness": null,
+  "live_extraction_latency_seconds": null,
+  "average_settled_round_duration_seconds": null,
+  "estimated_20000_round_completion_seconds": null,
+  "blockers": [
+    "Manual spins and final-settlement confirmations in the dedicated test browser are pending.",
+    "Loaded configuration must be rechecked before new live data can use the prior 98.08% benchmark.",
+    "Actual live winning/bonus semantics, retention and reload recovery remain unverified."
+  ],
+  "screenshot": "evidence/adapter-live/demo-loaded-awaiting-manual-entry.png",
+  "screenshot_sha256": "94423e96aa9486f6ccf6a974cb4b344899b542b6233922332cb9db23f843d066",
+  "no_spin_actions_initiated": true,
+  "visible_balance_eur": "10000.00",
+  "visible_wager_eur": "0.05",
+  "statistics_paid_rounds": 0,
+  "statistics_wagered_eur": "0.00",
+  "statistics_payout_eur": "0.00",
+  "history_open_attempt": "No separate History page opened in the observed zero-round state",
+  "additional_evidence": [
+    {
+      "path": "evidence/adapter-live/close.png",
+      "sha256": "d4ac2db1f0628810d6635893670846af72000e074aea48fae0e5e98d2fd51532"
+    },
+    {
+      "path": "evidence/adapter-live/demo-loaded-awaiting-manual-entry.png",
+      "sha256": "94423e96aa9486f6ccf6a974cb4b344899b542b6233922332cb9db23f843d066"
+    },
+    {
+      "path": "evidence/adapter-live/enter.png",
+      "sha256": "9c6340040d0f68cc86873ea2c0b3331c16d857763f7f1eaabbebfbf22d932772"
+    },
+    {
+      "path": "evidence/adapter-live/statistics-zero.png",
+      "sha256": "8a60dba1a70d82c38b0bf47ea904f165ba95a21f26f4ee8b1b3c923169a63b5c"
+    }
+  ]
+}

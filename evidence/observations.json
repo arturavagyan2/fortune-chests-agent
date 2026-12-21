@@ -1,0 +1,41 @@
+[
+  {
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "game": "Fortune Chests",
+    "session_alias": "SESSION_A",
+    "round_number": 1,
+    "time_display_raw": "12/19/2026, 1:55:29 PM",
+    "timestamp_timezone": null,
+    "currency": "EUR",
+    "wager_minor": 5,
+    "payout_minor": 0,
+    "source": "history_html",
+    "bonus_details": null
+  },
+  {
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "game": "Fortune Chests",
+    "session_alias": "SESSION_A",
+    "round_number": 4,
+    "time_display_raw": "12/19/2026, 2:02:49 PM",
+    "timestamp_timezone": null,
+    "currency": "EUR",
+    "wager_minor": 5,
+    "payout_minor": 0,
+    "source": "history_html",
+    "bonus_details": null
+  },
+  {
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "game": "Fortune Chests",
+    "session_alias": "SESSION_A",
+    "round_number": 5,
+    "time_display_raw": "12/19/2026, 2:02:52 PM",
+    "timestamp_timezone": null,
+    "currency": "EUR",
+    "wager_minor": 5,
+    "payout_minor": 0,
+    "source": "history_html",
+    "bonus_details": null
+  }
+]

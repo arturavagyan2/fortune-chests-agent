@@ -1,0 +1,4 @@
+game,session_id,round_number,currency,wager_minor,payout_minor,time_display_raw,configuration_id,evidence_kind,coverage_complete
+Fortune Chests,SESSION_A,1,EUR,5,0,"12/19/2026, 1:55:29 PM",demo_loaded_9808_v1_1,observed,False
+Fortune Chests,SESSION_A,4,EUR,5,0,"12/19/2026, 2:02:49 PM",demo_loaded_9808_v1_1,observed,False
+Fortune Chests,SESSION_A,5,EUR,5,0,"12/19/2026, 2:02:52 PM",demo_loaded_9808_v1_1,observed,False

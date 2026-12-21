@@ -1,0 +1,12 @@
+# Community Cloud runtime: tested direct dependencies; no browser binaries needed.
+streamlit==1.68.0
+plotly==6.9.0
+pillow==12.3.0
+numpy==2.5.5
+pandas==3.1.2
+imageio-ffmpeg==0.8.2
+langgraph==1.3.5
+langgraph-checkpoint-sqlite==3.2.0
+openai==2.54.0
+jsonschema==4.26.0
+-e .

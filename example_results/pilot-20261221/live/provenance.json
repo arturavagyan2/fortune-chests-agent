@@ -1,0 +1,96 @@
+{
+  "evidence_kind": "observed",
+  "new_manual_paid_rounds": 1,
+  "generated_at": "2026-12-21T11:10:44.300875+00:00",
+  "identity_note": "PILOT_SESSION_20261221 is a documented alias; full identity and signed URLs remain private. No rows are synthetic.",
+  "configuration": {
+    "configuration_id": "PILOT_DEMO_20261221",
+    "loaded_rtp_percent": "98.08",
+    "version": "1.1",
+    "loaded_rtp_reverified": true,
+    "evidence": "loaded-rtp-9808.png",
+    "sha256": "e8187fa2fe6652cfb57cce513abd460912d70de87a097c7416f220509bae2f9b",
+    "verified_at": "2026-12-21T11:08:48.159174+00:00",
+    "risk_game_excluded": true
+  },
+  "captures": [
+    {
+      "capture_id": 1,
+      "captured_at_utc": "2026-12-21T11:06:54.734327+00:00",
+      "extraction_seconds": 0.8090654650004581,
+      "status": "committed",
+      "original_raw_sha256": "d23cb1a3a02093e45efd0631657eb7d2fd6c20aa22cac81311d894c7e2121641",
+      "sanitized_html": "capture-1-sanitized.html",
+      "sanitized_html_sha256": "14f8ca734fae1b990944ab33dc9933943b482da69bad2c182cea5e517c9fe82c"
+    }
+  ],
+  "human_bracketed_timings": [],
+  "private_original_ledger": "work/pilot-20261221-direct/ledger.sqlite",
+  "validation": {
+    "valid_complete_sample": true,
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": [],
+    "progress": {
+      "experiment_id": "pilot_20261221_observed",
+      "evidence_kind": "observed",
+      "configuration_id": "PILOT_DEMO_20261221",
+      "completed_rounds": 1,
+      "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+      "expected_rounds": 1,
+      "missing_records": 0,
+      "coverage_bounds_known": true,
+      "data_completeness": 1.0,
+      "coverage_complete": true,
+      "unresolved_extraction_errors": 0,
+      "historical_extraction_errors": 1,
+      "elapsed_wall_seconds": 237.427107,
+      "elapsed_ingestion_seconds": 0.00401885001338087,
+      "elapsed_gameplay_seconds": null,
+      "verified_prefix_rounds": 1,
+      "target_spins": 200,
+      "target_complete": false,
+      "sessions": [
+        {
+          "session_id": "PILOT_SESSION_20261221",
+          "first_round": 1,
+          "expected_last_round": 1,
+          "observed_rounds": 1,
+          "missing_ranges": [],
+          "bounds_evidence": "Fresh session Statistics shows exactly 1 paid round, EUR 0.05 wager, EUR 0 payout; private statistics-one-raw.png. User reports lost after requested full settlement."
+        }
+      ],
+      "checkpoints": [
+        {
+          "spins": 200,
+          "reached": false
+        },
+        {
+          "spins": 500,
+          "reached": false
+        },
+        {
+          "spins": 1000,
+          "reached": false
+        },
+        {
+          "spins": 2000,
+          "reached": false
+        },
+        {
+          "spins": 20000,
+          "reached": false
+        }
+      ]
+    },
+    "issues": [
+      {
+        "id": 1,
+        "source_id": 1,
+        "source_row": null,
+        "message": "observer capture rejected: incomplete_or_unexpected_history_records",
+        "resolved_note": "2026-12-21T11:08:27.417327+00:00 Explicit review: unrelated-game row caused overstrict rejection. Selected Fortune Chests round 1 is same-session, EUR 0.05 wager / EUR 0 payout and matches Statistics. Fixed adapter reprocessed original raw source with its original capture timestamp; no outcome reconstructed."
+      }
+    ]
+  },
+  "settlement_note": "Manual losing-round attestation plus displayed Statistics and History reconciliation; winning/bonus finality not yet verified."
+}

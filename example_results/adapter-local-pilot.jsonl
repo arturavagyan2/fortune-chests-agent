@@ -1,0 +1,5 @@
+{"at": "2026-12-19T13:23:26.850073+00:00", "event": "run_started", "min_interval_seconds": 0, "mode": "local_fixture", "run_id": "03b452137f934b669737147d89eb2077"}
+{"at": "2026-12-19T13:23:27.176046+00:00", "capture_id": 1, "deferred": 0, "duplicates": 2, "errors": 0, "event": "capture_committed", "inserted": 0, "run_id": "03b452137f934b669737147d89eb2077"}
+{"at": "2026-12-19T13:23:27.188482+00:00", "checkpoints": [{"reached": false, "spins": 200}, {"reached": false, "spins": 500}, {"reached": false, "spins": 1000}, {"reached": false, "spins": 2000}, {"reached": false, "spins": 20000}], "completed_rounds": 3, "event": "progress", "missing_records": 2, "run_id": "03b452137f934b669737147d89eb2077"}
+{"at": "2026-12-19T13:23:27.204865+00:00", "error_type": "ObservationPaused", "event": "paused", "reason": "missing_rounds; stop manual spins and inspect coverage", "run_id": "03b452137f934b669737147d89eb2077"}
+{"at": "2026-12-19T13:23:27.232325+00:00", "event": "run_paused", "polls": 1, "run_id": "03b452137f934b669737147d89eb2077"}

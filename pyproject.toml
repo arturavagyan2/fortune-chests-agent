@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fortune-chests-agent"
+version = "0.1.0"
+description = "Evidence-preserving Fortune Chests experiment agent, deterministic analysis and Streamlit presentation"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+observation = ["playwright>=1.49,<2"]
+orchestration = ["langgraph>=1.3.5,<2", "langgraph-checkpoint-sqlite>=3.2,<4", "openai>=2.54,<3", "jsonschema>=4.26,<5"]
+
+presentation = ["streamlit>=1.68,<2", "plotly>=6.9,<7", "pillow>=12,<13", "numpy>=2,<3", "imageio-ffmpeg>=0.8,<1"]
+
+[project.scripts]
+fortune-chests = "fortune_chests.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fortune_chests*"]

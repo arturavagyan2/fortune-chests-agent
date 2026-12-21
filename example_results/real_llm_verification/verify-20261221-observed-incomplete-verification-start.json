@@ -1,0 +1,9 @@
+{
+  "scenario": "observed-incomplete",
+  "run_id": "verify-20261221-observed-incomplete",
+  "requested_model": "gpt-6.2-sol",
+  "started_at": "2026-12-21T09:53:52.728012+00:00",
+  "offline_fallback_allowed": false,
+  "partial_analysis_explicitly_enabled": true,
+  "interruption_injected": false
+}

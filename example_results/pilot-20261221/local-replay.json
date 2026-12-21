@@ -1,0 +1,85 @@
+{
+  "run_id": "6677512b776c4584825b70a1392d3e17",
+  "mode": "local_fixture",
+  "status": "paused",
+  "capture_count": 1,
+  "unique_records_added": 0,
+  "duplicate_records": 2,
+  "capture_errors": 0,
+  "deferred_records": 0,
+  "deferred_observations": 0,
+  "active_observation_seconds": 0.733432006003568,
+  "records_per_second_observed": 0.0,
+  "extraction_latency_seconds_mean": 0.5907343889994081,
+  "extraction_latency_seconds_max": 0.5907343889994081,
+  "processing_seconds_mean": 0.027913097001146525,
+  "average_settled_round_duration_seconds": null,
+  "duration_basis": "operator-bracketed intervals, not measured game-engine animation time",
+  "timed_rounds": 0,
+  "estimated_remaining_seconds": null,
+  "eta_basis": "withheld: fixture mode, incomplete coverage, inadequate live samples, deferral or paused run",
+  "progress": {
+    "experiment_id": "stage1_observed",
+    "evidence_kind": "observed",
+    "configuration_id": "demo_loaded_9808_v1_1",
+    "completed_rounds": 3,
+    "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+    "expected_rounds": 5,
+    "missing_records": 2,
+    "coverage_bounds_known": true,
+    "data_completeness": 0.6,
+    "coverage_complete": false,
+    "unresolved_extraction_errors": 0,
+    "historical_extraction_errors": 0,
+    "elapsed_wall_seconds": 5.418612,
+    "elapsed_ingestion_seconds": 0.008880192966898903,
+    "elapsed_gameplay_seconds": null,
+    "verified_prefix_rounds": 1,
+    "target_spins": 20000,
+    "target_complete": false,
+    "sessions": [
+      {
+        "session_id": "SESSION_A",
+        "first_round": 1,
+        "expected_last_round": 5,
+        "observed_rounds": 3,
+        "missing_ranges": [
+          {
+            "first": 2,
+            "last": 3,
+            "count": 2
+          }
+        ],
+        "bounds_evidence": "Stage 1 Statistics screenshot statistics-5.jpg: five rounds, EUR 0.25 staked, EUR 0.00 won."
+      }
+    ],
+    "checkpoints": [
+      {
+        "spins": 200,
+        "reached": false
+      },
+      {
+        "spins": 500,
+        "reached": false
+      },
+      {
+        "spins": 1000,
+        "reached": false
+      },
+      {
+        "spins": 2000,
+        "reached": false
+      },
+      {
+        "spins": 20000,
+        "reached": false
+      }
+    ]
+  },
+  "pilot_kind": "LOCAL_CAPTURE_REPLAY_NOT_LIVE_GAME",
+  "findings": [
+    "Actual captured HTML reused; no new game results generated.",
+    "Ledger retains rounds 1,4,5; missing rounds 2,3 are not reconstructed.",
+    "Stops after detecting known gaps; game throughput and settled duration are unmeasured."
+  ]
+}

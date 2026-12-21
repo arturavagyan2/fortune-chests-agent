@@ -1,0 +1,79 @@
+{
+  "run_id": "9101d6ed14a949468cd5c876831190ba",
+  "mode": "live",
+  "status": "paused",
+  "capture_count": 1,
+  "unique_records_added": 0,
+  "duplicate_records": 0,
+  "capture_errors": 1,
+  "deferred_records": 0,
+  "deferred_observations": 0,
+  "active_observation_seconds": 0.9345466569939163,
+  "records_per_second_observed": 0.0,
+  "extraction_latency_seconds_mean": 0.8090654650004581,
+  "extraction_latency_seconds_max": 0.8090654650004581,
+  "processing_seconds_mean": 0.020087813987629488,
+  "average_settled_round_duration_seconds": null,
+  "duration_basis": "operator-bracketed intervals, not measured game-engine animation time",
+  "timed_rounds": 0,
+  "estimated_remaining_seconds": null,
+  "eta_basis": "withheld: fixture mode, incomplete coverage, inadequate live samples, deferral or paused run",
+  "progress": {
+    "experiment_id": "pilot_20261221_observed",
+    "evidence_kind": "observed",
+    "configuration_id": "PILOT_DEMO_20261221",
+    "completed_rounds": 0,
+    "completed_rounds_definition": "unique validated History-visible records; bonus finality not certified",
+    "expected_rounds": 1,
+    "missing_records": 1,
+    "coverage_bounds_known": true,
+    "data_completeness": 0.0,
+    "coverage_complete": false,
+    "unresolved_extraction_errors": 1,
+    "historical_extraction_errors": 1,
+    "elapsed_wall_seconds": 8.010864,
+    "elapsed_ingestion_seconds": 0,
+    "elapsed_gameplay_seconds": null,
+    "verified_prefix_rounds": 0,
+    "target_spins": 200,
+    "target_complete": false,
+    "sessions": [
+      {
+        "session_id": "PILOT_SESSION_20261221",
+        "first_round": 1,
+        "expected_last_round": 1,
+        "observed_rounds": 0,
+        "missing_ranges": [
+          {
+            "first": 1,
+            "last": 1,
+            "count": 1
+          }
+        ],
+        "bounds_evidence": "Fresh session Statistics shows exactly 1 paid round, EUR 0.05 wager, EUR 0 payout; private statistics-one-raw.png. User reports lost after requested full settlement."
+      }
+    ],
+    "checkpoints": [
+      {
+        "spins": 200,
+        "reached": false
+      },
+      {
+        "spins": 500,
+        "reached": false
+      },
+      {
+        "spins": 1000,
+        "reached": false
+      },
+      {
+        "spins": 2000,
+        "reached": false
+      },
+      {
+        "spins": 20000,
+        "reached": false
+      }
+    ]
+  }
+}
